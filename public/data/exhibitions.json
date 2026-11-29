@@ -1,159 +1,5 @@
 [
   {
-    "id": "70b41b45-e654-57fc-8bfb-e64d3f2943b7",
-    "title": "디자인코리아 2026",
-    "image_url": "https://www.coex.co.kr/wp-content/uploads/2026/01/디자인코리아-키비주얼-포스터-정사각형.png",
-    "description": "",
-    "venue": "Hall B",
-    "location": "서울시 강남구 삼성동",
-    "start_date": "2026-11-25",
-    "end_date": "2026-11-29",
-    "fee": null,
-    "source": "COEX",
-    "original_url": "https://www.coex.co.kr/exhibitions/%eb%94%94%ec%9e%90%ec%9d%b8%ec%bd%94%eb%a6%ac%ec%95%84-2026/?var_page=1&search_start_date=2026.11.29&search_end_date=2026.12.29&list_type=LIST",
-    "created_at": "2026-11-29"
-  },
-  {
-    "id": "a8b4331c-8034-54bd-83b6-9dde3bcbd988",
-    "title": "고양 가구엑스포 & 홈앤리빙 더아트페스타",
-    "image_url": "https://www.kintex.com/imageView.do?atchmnflNo=469412&fileseq=1",
-    "description": "",
-    "venue": "전시홀 9",
-    "location": "경기도 고양시 일산서구",
-    "start_date": "2026-11-26",
-    "end_date": "2026-11-29",
-    "fee": null,
-    "source": "KINTEX",
-    "original_url": "https://www.kintex.com/web/ko/event/view.do?seq=26080707",
-    "created_at": "2026-11-29"
-  },
-  {
-    "id": "eb13ee0b-259f-519c-8b74-445b95756d7c",
-    "title": "제55회 맘앤베이비엑스포",
-    "image_url": "https://www.kintex.com/imageView.do?atchmnflNo=469353&fileseq=2",
-    "description": "",
-    "venue": "전시홀 10",
-    "location": "경기도 고양시 일산서구",
-    "start_date": "2026-11-26",
-    "end_date": "2026-11-29",
-    "fee": null,
-    "source": "KINTEX",
-    "original_url": "https://www.kintex.com/web/ko/event/view.do?seq=26091701",
-    "created_at": "2026-11-29"
-  },
-  {
-    "id": "c64b7dc7-76ac-5992-809d-63ea62549229",
-    "title": "2026 서울디자인페스티벌",
-    "image_url": "https://www.coex.co.kr/wp-content/uploads/2026/02/sdf-로고-2-garam-yun.jpg",
-    "description": "",
-    "venue": "Hall A",
-    "location": "서울시 강남구 삼성동",
-    "start_date": "2026-11-26",
-    "end_date": "2026-11-29",
-    "fee": null,
-    "source": "COEX",
-    "original_url": "https://www.coex.co.kr/exhibitions/2026-%ec%84%9c%ec%9a%b8%eb%94%94%ec%9e%90%ec%9d%b8%ed%8e%98%ec%8a%a4%ed%8b%b0%eb%b2%8c/?var_page=1&search_start_date=2026.11.29&search_end_date=2026.12.29&list_type=LIST",
-    "created_at": "2026-11-29"
-  },
-  {
-    "id": "be444094-7711-5dc0-8b51-2c9705f3f70b",
-    "title": "2026 국제아웃도어캠핑&레포츠페스티벌 더 파이널 시즌 PART 2",
-    "image_url": "https://www.kintex.com/imageView.do?atchmnflNo=469177&fileseq=3",
-    "description": "",
-    "venue": "전시홀 7",
-    "location": "경기도 고양시 일산서구",
-    "start_date": "2026-11-27",
-    "end_date": "2026-11-29",
-    "fee": null,
-    "source": "KINTEX",
-    "original_url": "https://www.kintex.com/web/ko/event/view.do?seq=26043007",
-    "created_at": "2026-11-29"
-  },
-  {
-    "id": "16f73b3b-eb38-59b9-b397-83f5a5291c10",
-    "title": "2026 우리쌀 우리술 K-라이스 페스타",
-    "image_url": "https://www.kintex.com/imageView.do?atchmnflNo=469428&fileseq=3",
-    "description": "",
-    "venue": "전시홀 2",
-    "location": "경기도 고양시 일산서구",
-    "start_date": "2026-11-27",
-    "end_date": "2026-11-29",
-    "fee": null,
-    "source": "KINTEX",
-    "original_url": "https://www.kintex.com/web/ko/event/view.do?seq=26070806",
-    "created_at": "2026-11-29"
-  },
-  {
-    "id": "2c8168b7-4086-54c3-b531-7691a1f1eb07",
-    "title": "제8회 대한민국 사회연대경제박람회 및 국제컨퍼런스",
-    "image_url": "https://www.kintex.com/imageView.do?atchmnflNo=469385&fileseq=8",
-    "description": "",
-    "venue": "전시홀 5A",
-    "location": "경기도 고양시 일산서구",
-    "start_date": "2026-11-27",
-    "end_date": "2026-11-29",
-    "fee": null,
-    "source": "KINTEX",
-    "original_url": "https://www.kintex.com/web/ko/event/view.do?seq=26090101",
-    "created_at": "2026-11-29"
-  },
-  {
-    "id": "9cd1a594-7862-594f-a646-dc6ae80f3df8",
-    "title": "코리아 라면페스타",
-    "image_url": "https://www.kintex.com/imageView.do?atchmnflNo=469420&fileseq=1",
-    "description": "",
-    "venue": "전시홀 8B",
-    "location": "경기도 고양시 일산서구",
-    "start_date": "2026-11-27",
-    "end_date": "2026-11-29",
-    "fee": null,
-    "source": "KINTEX",
-    "original_url": "https://www.kintex.com/web/ko/event/view.do?seq=26110408",
-    "created_at": "2026-11-29"
-  },
-  {
-    "id": "d96cff81-e09e-5ad7-b855-7136730727dc",
-    "title": "제46회 iBN 호주유학 박람회",
-    "image_url": "https://www.coex.co.kr/wp-content/uploads/2026/10/대표이미지.png",
-    "description": "",
-    "venue": "컨퍼런스룸(남) 3F",
-    "location": "서울시 강남구 삼성동",
-    "start_date": "2026-11-28",
-    "end_date": "2026-11-29",
-    "fee": null,
-    "source": "COEX",
-    "original_url": "https://www.coex.co.kr/exhibitions/%ec%a0%9c46%ed%9a%8c-ibn-%ed%98%b8%ec%a3%bc%ec%9c%a0%ed%95%99-%eb%b0%95%eb%9e%8c%ed%9a%8c/?var_page=1&search_start_date=2026.11.29&search_end_date=2026.12.29&list_type=LIST",
-    "created_at": "2026-11-29"
-  },
-  {
-    "id": "aff9fcde-6e95-5fca-959b-5773ea53f07e",
-    "title": "제437회 웨덱스 웨딩박람회",
-    "image_url": "https://www.coex.co.kr/wp-content/uploads/2026/11/2026-웨딩박람회_엠블럼_2.jpg",
-    "description": "",
-    "venue": "코엑스 3층 317~318호",
-    "location": "서울시 강남구 삼성동",
-    "start_date": "2026-11-28",
-    "end_date": "2026-11-29",
-    "fee": null,
-    "source": "COEX",
-    "original_url": "https://www.coex.co.kr/exhibitions/%ec%a0%9c437%ed%9a%8c-%ec%9b%a8%eb%8d%b1%ec%8a%a4-%ec%9b%a8%eb%94%a9%eb%b0%95%eb%9e%8c%ed%9a%8c/?var_page=1&search_start_date=2026.11.29&search_end_date=2026.12.29&list_type=LIST",
-    "created_at": "2026-11-29"
-  },
-  {
-    "id": "3c28e7ae-bc70-5a14-917c-c791a394c3ac",
-    "title": "2026년 G-PRC 글로벌 로봇 챔피언십",
-    "image_url": "https://cdn.coexmagok.co.kr/wp-content/uploads/2026/08/2026-G-PRC-GLOBAL-PRO-ROBOT-CHAMPIONSHIP.png",
-    "description": "",
-    "venue": "COEX Magok",
-    "location": "서울시 강서구 마곡동",
-    "start_date": "2026-11-29",
-    "end_date": "2026-11-29",
-    "fee": null,
-    "source": "COEX Magok",
-    "original_url": "https://coexmagok.co.kr/exhibitions/2026%eb%85%84-g-prc-%ea%b8%80%eb%a1%9c%eb%b2%8c-%eb%a1%9c%eb%b4%87-%ec%b1%94%ed%94%bc%ec%96%b8%ec%8b%ad/",
-    "created_at": "2026-11-29"
-  },
-  {
     "id": "bc2ca6de-770f-518c-9af2-6018b1612243",
     "title": "2026 부산 내일(JOB)의 발견 '기업설명회'",
     "image_url": "https://www.bexco.co.kr/resources/_Img/Contents/event_noimg02.jpg",
@@ -182,7 +28,7 @@
     "created_at": "2026-11-29"
   },
   {
-    "id": "a0eb032c-4e81-5cfe-bb70-83511003f793",
+    "id": "fd60bd4c-02ff-5608-84bb-ffbaea12fe66",
     "title": "2026 서울국제발명전시회",
     "image_url": "https://www.coex.co.kr/wp-content/uploads/2026/01/2026-서울전-배너_국문-610x610-1.jpg",
     "description": "",
@@ -192,11 +38,11 @@
     "end_date": "2026-12-05",
     "fee": null,
     "source": "COEX",
-    "original_url": "https://www.coex.co.kr/exhibitions/2026-%ec%84%9c%ec%9a%b8%ea%b5%ad%ec%a0%9c%eb%b0%9c%eb%aa%85%ec%a0%84%ec%8b%9c%ed%9a%8c/?var_page=1&search_start_date=2026.11.29&search_end_date=2026.12.29&list_type=LIST",
+    "original_url": "https://www.coex.co.kr/exhibitions/2026-%ec%84%9c%ec%9a%b8%ea%b5%ad%ec%a0%9c%eb%b0%9c%eb%aa%85%ec%a0%84%ec%8b%9c%ed%9a%8c/?var_page=1&search_start_date=2026.11.30&search_end_date=2026.12.30&list_type=LIST",
     "created_at": "2026-11-29"
   },
   {
-    "id": "03732803-add2-5849-892b-55c743e1095c",
+    "id": "5551a5e4-d4f2-5abd-973c-cac2cddfdae2",
     "title": "2026 대한민국발명특허대전",
     "image_url": "https://www.coex.co.kr/wp-content/uploads/2026/01/2026-서울전-배너_국문-610x610-1.jpg",
     "description": "",
@@ -206,11 +52,11 @@
     "end_date": "2026-12-05",
     "fee": null,
     "source": "COEX",
-    "original_url": "https://www.coex.co.kr/exhibitions/2026-%eb%8c%80%ed%95%9c%eb%af%bc%ea%b5%ad%eb%b0%9c%eb%aa%85%ed%8a%b9%ed%97%88%eb%8c%80%ec%a0%84/?var_page=1&search_start_date=2026.11.29&search_end_date=2026.12.29&list_type=LIST",
+    "original_url": "https://www.coex.co.kr/exhibitions/2026-%eb%8c%80%ed%95%9c%eb%af%bc%ea%b5%ad%eb%b0%9c%eb%aa%85%ed%8a%b9%ed%97%88%eb%8c%80%ec%a0%84/?var_page=1&search_start_date=2026.11.30&search_end_date=2026.12.30&list_type=LIST",
     "created_at": "2026-11-29"
   },
   {
-    "id": "a5f05146-4cd1-5869-a96b-829556aeff15",
+    "id": "ffb16fed-c464-5438-bcce-4b96d2df4dc2",
     "title": "2026 상표·디자인권展",
     "image_url": "https://www.coex.co.kr/wp-content/uploads/2026/01/2026-서울전-배너_국문-610x610-1.jpg",
     "description": "",
@@ -220,11 +66,11 @@
     "end_date": "2026-12-05",
     "fee": null,
     "source": "COEX",
-    "original_url": "https://www.coex.co.kr/exhibitions/2026-%ec%83%81%ed%91%9c%c2%b7%eb%94%94%ec%9e%90%ec%9d%b8%ea%b6%8c%e5%b1%95/?var_page=1&search_start_date=2026.11.29&search_end_date=2026.12.29&list_type=LIST",
+    "original_url": "https://www.coex.co.kr/exhibitions/2026-%ec%83%81%ed%91%9c%c2%b7%eb%94%94%ec%9e%90%ec%9d%b8%ea%b6%8c%e5%b1%95/?var_page=1&search_start_date=2026.11.30&search_end_date=2026.12.30&list_type=LIST",
     "created_at": "2026-11-29"
   },
   {
-    "id": "1ba40d62-cdf8-5ac3-96f4-d735544d9802",
+    "id": "2cc0e86c-2c95-5538-9617-638881913051",
     "title": "2026 월드 웹툰 페스티벌",
     "image_url": "https://www.coex.co.kr/wp-content/uploads/2026/08/WEFE_키비주얼_1080x1080.png",
     "description": "",
@@ -234,11 +80,11 @@
     "end_date": "2026-12-06",
     "fee": null,
     "source": "COEX",
-    "original_url": "https://www.coex.co.kr/exhibitions/2026-%ec%9b%94%eb%93%9c-%ec%9b%b9%ed%88%b0-%ed%8e%98%ec%8a%a4%ed%8b%b0%eb%b2%8c/?var_page=1&search_start_date=2026.11.29&search_end_date=2026.12.29&list_type=LIST",
+    "original_url": "https://www.coex.co.kr/exhibitions/2026-%ec%9b%94%eb%93%9c-%ec%9b%b9%ed%88%b0-%ed%8e%98%ec%8a%a4%ed%8b%b0%eb%b2%8c/?var_page=1&search_start_date=2026.11.30&search_end_date=2026.12.30&list_type=LIST",
     "created_at": "2026-11-29"
   },
   {
-    "id": "d3c337ab-e307-5233-b9ab-7dcd4620b685",
+    "id": "9aefad79-c183-59d3-85b3-caae38c6f4f8",
     "title": "제11회 대한민국 소프트웨어 대전, 소프트웨이브 2026",
     "image_url": "https://www.coex.co.kr/wp-content/uploads/2025/03/소프트웨이브2026_26년도-코엑스웹배너_261119-2.png",
     "description": "",
@@ -248,7 +94,7 @@
     "end_date": "2026-12-04",
     "fee": null,
     "source": "COEX",
-    "original_url": "https://www.coex.co.kr/exhibitions/%ec%a0%9c11%ed%9a%8c-%eb%8c%80%ed%95%9c%eb%af%bc%ea%b5%ad-%ec%86%8c%ed%94%84%ed%8a%b8%ec%9b%a8%ec%96%b4-%eb%8c%80%ec%a0%84-%ec%86%8c%ed%94%84%ed%8a%b8%ec%9b%a8%ec%9d%b4%eb%b8%8c-2026/?var_page=1&search_start_date=2026.11.29&search_end_date=2026.12.29&list_type=LIST",
+    "original_url": "https://www.coex.co.kr/exhibitions/%ec%a0%9c11%ed%9a%8c-%eb%8c%80%ed%95%9c%eb%af%bc%ea%b5%ad-%ec%86%8c%ed%94%84%ed%8a%b8%ec%9b%a8%ec%96%b4-%eb%8c%80%ec%a0%84-%ec%86%8c%ed%94%84%ed%8a%b8%ec%9b%a8%ec%9d%b4%eb%b8%8c-2026/?var_page=1&search_start_date=2026.11.30&search_end_date=2026.12.30&list_type=LIST",
     "created_at": "2026-11-29"
   },
   {
@@ -322,7 +168,7 @@
     "created_at": "2026-11-29"
   },
   {
-    "id": "569c37ae-891a-55d7-b45d-060c8aa5b9e0",
+    "id": "14962dd1-5fe7-5800-84da-9111b6cd04ac",
     "title": "2026 AI × 바이오 융합기술 파트너링데이",
     "image_url": "https://www.coex.co.kr/wp-content/uploads/2026/11/시공아이피씨-홈페이지-엠블렘_제출용.jpg",
     "description": "",
@@ -332,7 +178,7 @@
     "end_date": "2026-12-03",
     "fee": null,
     "source": "COEX",
-    "original_url": "https://www.coex.co.kr/exhibitions/2026-ai-x-%eb%b0%94%ec%9d%b4%ec%98%a4-%ec%9c%b5%ed%95%a9%ea%b8%b0%ec%88%a0-%ed%8c%8c%ed%8a%b8%eb%84%88%eb%a7%81%eb%8d%b0%ec%9d%b4/?var_page=1&search_start_date=2026.11.29&search_end_date=2026.12.29&list_type=LIST",
+    "original_url": "https://www.coex.co.kr/exhibitions/2026-ai-x-%eb%b0%94%ec%9d%b4%ec%98%a4-%ec%9c%b5%ed%95%a9%ea%b8%b0%ec%88%a0-%ed%8c%8c%ed%8a%b8%eb%84%88%eb%a7%81%eb%8d%b0%ec%9d%b4/?var_page=1&search_start_date=2026.11.30&search_end_date=2026.12.30&list_type=LIST",
     "created_at": "2026-11-29"
   },
   {
@@ -420,7 +266,7 @@
     "created_at": "2026-11-29"
   },
   {
-    "id": "71b63963-a660-59b9-8f7a-a91c075a8335",
+    "id": "0466db5d-bb83-5007-b70c-1014e4a942f5",
     "title": "연말 직원 교육 및 강의",
     "image_url": "https://www.bexco.co.kr/resources/_Img/Contents/event_noimg02.jpg",
     "description": "",
@@ -430,11 +276,11 @@
     "end_date": "2026-12-04",
     "fee": null,
     "source": "BEXCO",
-    "original_url": "https://www.bexco.co.kr/kor/CMS/EventScheduleMgr/view.do?mCode=MN214&page=2&&event_seq=16950",
+    "original_url": "https://www.bexco.co.kr/kor/CMS/EventScheduleMgr/view.do?mCode=MN214&&event_seq=16950",
     "created_at": "2026-11-29"
   },
   {
-    "id": "bd2989f8-a083-5d98-9968-7b79b0012676",
+    "id": "fdae2bbf-d916-5fe4-bf3c-208e4eb312c7",
     "title": "2026 부울경관광벤처페스티벌",
     "image_url": "https://www.bexco.co.kr/resources/_Img/Contents/event_noimg02.jpg",
     "description": "",
@@ -444,7 +290,7 @@
     "end_date": "2026-12-04",
     "fee": null,
     "source": "BEXCO",
-    "original_url": "https://www.bexco.co.kr/kor/CMS/EventScheduleMgr/view.do?mCode=MN214&page=2&&event_seq=16953",
+    "original_url": "https://www.bexco.co.kr/kor/CMS/EventScheduleMgr/view.do?mCode=MN214&&event_seq=16953",
     "created_at": "2026-11-29"
   },
   {
@@ -462,7 +308,7 @@
     "created_at": "2026-11-29"
   },
   {
-    "id": "bfdc032f-3863-5a0c-ab0a-b1d57b3f185b",
+    "id": "69b5aedd-e4e7-5ccd-85ba-c8c68c5de23d",
     "title": "유학네트 유학박람회",
     "image_url": "https://www.coex.co.kr/wp-content/uploads/2026/11/유학-박람회-안내-포스터-1-1.png",
     "description": "",
@@ -472,11 +318,11 @@
     "end_date": "2026-12-05",
     "fee": null,
     "source": "COEX",
-    "original_url": "https://www.coex.co.kr/exhibitions/%ec%9c%a0%ed%95%99%eb%84%a4%ed%8a%b8-%ec%9c%a0%ed%95%99%eb%b0%95%eb%9e%8c%ed%9a%8c-8/?var_page=1&search_start_date=2026.11.29&search_end_date=2026.12.29&list_type=LIST",
+    "original_url": "https://www.coex.co.kr/exhibitions/%ec%9c%a0%ed%95%99%eb%84%a4%ed%8a%b8-%ec%9c%a0%ed%95%99%eb%b0%95%eb%9e%8c%ed%9a%8c-8/?var_page=1&search_start_date=2026.11.30&search_end_date=2026.12.30&list_type=LIST",
     "created_at": "2026-11-29"
   },
   {
-    "id": "eda6e104-462a-5faf-821d-b11c2091e903",
+    "id": "a223213d-d9c0-5e00-ba17-692218a01df7",
     "title": "2027 유웨이 유학 박람회",
     "image_url": "https://www.coex.co.kr/wp-content/uploads/2026/11/홈페이지용-610-x-610-px.jpg",
     "description": "",
@@ -486,7 +332,21 @@
     "end_date": "2026-12-06",
     "fee": null,
     "source": "COEX",
-    "original_url": "https://www.coex.co.kr/exhibitions/2027-%ec%9c%a0%ec%9b%a8%ec%9d%b4-%ec%9c%a0%ed%95%99-%eb%b0%95%eb%9e%8c%ed%9a%8c/?var_page=1&search_start_date=2026.11.29&search_end_date=2026.12.29&list_type=LIST",
+    "original_url": "https://www.coex.co.kr/exhibitions/2027-%ec%9c%a0%ec%9b%a8%ec%9d%b4-%ec%9c%a0%ed%95%99-%eb%b0%95%eb%9e%8c%ed%9a%8c/?var_page=1&search_start_date=2026.11.30&search_end_date=2026.12.30&list_type=LIST",
+    "created_at": "2026-11-29"
+  },
+  {
+    "id": "07661df4-efd5-5a73-80fe-2834cbc00a6b",
+    "title": "제438회 웨덱스 웨딩박람회",
+    "image_url": "https://www.coex.co.kr/wp-content/uploads/2026/11/2026-웨딩박람회_엠블럼_1-1.jpg",
+    "description": "",
+    "venue": "코엑스 3층 컨퍼런스룸 317호~318호",
+    "location": "서울시 강남구 삼성동",
+    "start_date": "2026-12-05",
+    "end_date": "2026-12-06",
+    "fee": null,
+    "source": "COEX",
+    "original_url": "https://www.coex.co.kr/exhibitions/%ec%a0%9c438%ed%9a%8c-%ec%9b%a8%eb%8d%b1%ec%8a%a4-%ec%9b%a8%eb%94%a9%eb%b0%95%eb%9e%8c%ed%9a%8c/?var_page=1&search_start_date=2026.11.30&search_end_date=2026.12.30&list_type=LIST",
     "created_at": "2026-11-29"
   },
   {
@@ -630,6 +490,90 @@
     "created_at": "2026-11-29"
   },
   {
+    "id": "14538910-86bd-5b20-9c7e-6f8484e1af06",
+    "title": "K-DEX",
+    "image_url": "https://www.kintex.com/imageView.do?atchmnflNo=469393&fileseq=11",
+    "description": "",
+    "venue": "전시홀 6A",
+    "location": "경기도 고양시 일산서구",
+    "start_date": "2026-12-08",
+    "end_date": "2026-12-11",
+    "fee": null,
+    "source": "KINTEX",
+    "original_url": "https://www.kintex.com/web/ko/event/view.do?seq=26101402",
+    "created_at": "2026-11-29"
+  },
+  {
+    "id": "8d8871a6-e0f0-52cf-9434-7d0ac6424390",
+    "title": "OCC 선물상자 검수 봉사",
+    "image_url": "https://www.kintex.com/imageView.do?atchmnflNo=469424&fileseq=1",
+    "description": "",
+    "venue": "전시홀 1 (제 1 전시장)",
+    "location": "경기도 고양시 일산서구",
+    "start_date": "2026-12-08",
+    "end_date": "2026-12-12",
+    "fee": null,
+    "source": "KINTEX",
+    "original_url": "https://www.kintex.com/web/ko/event/view.do?seq=26102307",
+    "created_at": "2026-11-29"
+  },
+  {
+    "id": "efd23144-79f2-5cd1-828c-de9c56b8a52f",
+    "title": "2026년 메가프로젝트 AIDC 정책․기술 컨퍼런스",
+    "image_url": "https://www.coex.co.kr/wp-content/uploads/2026/11/2026-메가프로젝트_AIDC-기술-컨퍼런스_웹배너.jpg",
+    "description": "",
+    "venue": "컨퍼런스룸(남) 3F",
+    "location": "서울시 강남구 삼성동",
+    "start_date": "2026-12-08",
+    "end_date": "2026-12-08",
+    "fee": null,
+    "source": "COEX",
+    "original_url": "https://www.coex.co.kr/exhibitions/2026%eb%85%84-%eb%a9%94%ea%b0%80%ed%94%84%eb%a1%9c%ec%a0%9d%ed%8a%b8-aidc-%ec%a0%95%ec%b1%85%e2%80%a4%ea%b8%b0%ec%88%a0-%ec%bb%a8%ed%8d%bc%eb%9f%b0%ec%8a%a4/?var_page=1&search_start_date=2026.11.30&search_end_date=2026.12.30&list_type=LIST",
+    "created_at": "2026-11-29"
+  },
+  {
+    "id": "6ed89a56-b8e2-567d-aef8-d4a6b788eba4",
+    "title": "컴업 2026",
+    "image_url": "https://www.coex.co.kr/wp-content/uploads/2026/07/KakaoTalk_20260714_171059124-JiHee.jpg",
+    "description": "",
+    "venue": "Hall C",
+    "location": "서울시 강남구 삼성동",
+    "start_date": "2026-12-09",
+    "end_date": "2026-12-11",
+    "fee": null,
+    "source": "COEX",
+    "original_url": "https://www.coex.co.kr/exhibitions/%ec%bb%b4%ec%97%85-2026/?var_page=1&search_start_date=2026.11.30&search_end_date=2026.12.30&list_type=LIST",
+    "created_at": "2026-11-29"
+  },
+  {
+    "id": "cc5e0b18-c3aa-588d-915b-a65bc0ebc5fc",
+    "title": "2026 코리아 테크 페스티벌",
+    "image_url": "https://www.coex.co.kr/wp-content/uploads/2026/10/2026-코리아-테크-페스티벌_코엑스-홈페이지-엠블럼09.30_용량축소.jpg",
+    "description": "",
+    "venue": "Hall B",
+    "location": "서울시 강남구 삼성동",
+    "start_date": "2026-12-09",
+    "end_date": "2026-12-11",
+    "fee": null,
+    "source": "COEX",
+    "original_url": "https://www.coex.co.kr/exhibitions/2026-%ec%bd%94%eb%a6%ac%ec%95%84-%ed%85%8c%ed%81%ac-%ed%8e%98%ec%8a%a4%ed%8b%b0%eb%b2%8c/?var_page=1&search_start_date=2026.11.30&search_end_date=2026.12.30&list_type=LIST",
+    "created_at": "2026-11-29"
+  },
+  {
+    "id": "631e9a5f-c51f-5801-8344-f14e7f9abaa9",
+    "title": "2026 이승윤 콘서트 [0]",
+    "image_url": "https://www.kintex.com/imageView.do?atchmnflNo=469407&fileseq=2",
+    "description": "",
+    "venue": "전시홀 10",
+    "location": "경기도 고양시 일산서구",
+    "start_date": "2026-12-11",
+    "end_date": "2026-12-13",
+    "fee": null,
+    "source": "KINTEX",
+    "original_url": "https://www.kintex.com/web/ko/event/view.do?seq=26102811",
+    "created_at": "2026-11-29"
+  },
+  {
     "id": "4fe7272f-7c24-55bc-af7b-26a617e57386",
     "title": "크리스마스 서울펫쇼",
     "image_url": "https://www.setec.or.kr/file/viewImg.do?fIdx=3721",
@@ -644,7 +588,7 @@
     "created_at": "2026-11-29"
   },
   {
-    "id": "7989d80b-3240-5324-8d49-e9c7bcb5bd47",
+    "id": "008c93c1-344a-5ed8-8f2f-efc9d385144b",
     "title": "2026 부산 핸드메이드페어 윈터",
     "image_url": "https://www.bexco.co.kr/resources/_Img/Contents/event_noimg01.jpg",
     "description": "",
@@ -654,7 +598,7 @@
     "end_date": "2026-12-13",
     "fee": null,
     "source": "BEXCO",
-    "original_url": "https://www.bexco.co.kr/kor/CMS/EventScheduleMgr/view.do?mCode=MN214&page=3&&event_seq=15800",
+    "original_url": "https://www.bexco.co.kr/kor/CMS/EventScheduleMgr/view.do?mCode=MN214&page=2&&event_seq=15800",
     "created_at": "2026-11-29"
   },
   {
@@ -669,6 +613,20 @@
     "fee": null,
     "source": "COEX Magok",
     "original_url": "https://coexmagok.co.kr/exhibitions/2026-%ec%bd%94%eb%a6%ac%ec%95%84%eb%8d%94%eb%a7%88/",
+    "created_at": "2026-11-29"
+  },
+  {
+    "id": "2d5894b4-f88e-5595-8bad-03bd816019e2",
+    "title": "코믹월드 WINTER 2026",
+    "image_url": "https://www.kintex.com/imageView.do?atchmnflNo=469433&fileseq=2",
+    "description": "",
+    "venue": "전시홀 2",
+    "location": "경기도 고양시 일산서구",
+    "start_date": "2026-12-12",
+    "end_date": "2026-12-13",
+    "fee": null,
+    "source": "KINTEX",
+    "original_url": "https://www.kintex.com/web/ko/event/view.do?seq=26082809",
     "created_at": "2026-11-29"
   },
   {
@@ -697,6 +655,48 @@
     "fee": null,
     "source": "SETEC",
     "original_url": "https://www.setec.or.kr/front/schedule/view.do?sIdx=2264",
+    "created_at": "2026-11-29"
+  },
+  {
+    "id": "96ec355d-c456-5c33-9efa-299e02ce516c",
+    "title": "부산교육한마당",
+    "image_url": "https://www.bexco.co.kr/resources/_Img/Contents/event_noimg01.jpg",
+    "description": "",
+    "venue": "BEXCO",
+    "location": "부산시 해운대구 APEC로",
+    "start_date": "2026-12-18",
+    "end_date": "2026-12-19",
+    "fee": null,
+    "source": "BEXCO",
+    "original_url": "https://www.bexco.co.kr/kor/CMS/EventScheduleMgr/view.do?mCode=MN214&page=3&&event_seq=16846",
+    "created_at": "2026-11-29"
+  },
+  {
+    "id": "9473d300-a044-5354-bcfb-3902fe74c89f",
+    "title": "KCNI 2026 in conjunction with the Annual Congress of KSIN",
+    "image_url": "https://cdn.coexmagok.co.kr/wp-content/uploads/2026/10/28150024/KCNI-2026_%EC%BD%94%EC%97%91%EC%8A%A4-%EB%A7%88%EA%B3%A1-%EB%B0%B0%EB%84%88.jpg",
+    "description": "",
+    "venue": "COEX Magok",
+    "location": "서울시 강서구 마곡동",
+    "start_date": "2026-12-18",
+    "end_date": "2026-12-19",
+    "fee": null,
+    "source": "COEX Magok",
+    "original_url": "https://coexmagok.co.kr/exhibitions/kcni-2026-in-conjunction-with-the-annual-congress-of-ksin/",
+    "created_at": "2026-11-29"
+  },
+  {
+    "id": "08decc84-770e-5a04-9aac-6fa0c6f2e81c",
+    "title": "문구전 2026 겨울",
+    "image_url": "https://www.kintex.com/imageView.do?atchmnflNo=469331&fileseq=1",
+    "description": "",
+    "venue": "전시홀 6",
+    "location": "경기도 고양시 일산서구",
+    "start_date": "2026-12-19",
+    "end_date": "2026-12-20",
+    "fee": null,
+    "source": "KINTEX",
+    "original_url": "https://www.kintex.com/web/ko/event/view.do?seq=26080613",
     "created_at": "2026-11-29"
   }
 ]
