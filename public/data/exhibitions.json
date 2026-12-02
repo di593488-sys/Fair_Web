@@ -1,6 +1,6 @@
 [
   {
-    "id": "ba94c99a-f683-58cb-99af-7bf0c9d0306c",
+    "id": "3339af35-0ac1-5d20-96f7-02b9425271d9",
     "title": "2026 서울국제발명전시회",
     "image_url": "https://www.coex.co.kr/wp-content/uploads/2026/01/2026-서울전-배너_국문-610x610-1.jpg",
     "description": "",
@@ -10,11 +10,11 @@
     "end_date": "2026-12-05",
     "fee": null,
     "source": "COEX",
-    "original_url": "https://www.coex.co.kr/exhibitions/2026-%ec%84%9c%ec%9a%b8%ea%b5%ad%ec%a0%9c%eb%b0%9c%eb%aa%85%ec%a0%84%ec%8b%9c%ed%9a%8c/?var_page=1&search_start_date=2026.12.02&search_end_date=2027.01.02&list_type=LIST",
+    "original_url": "https://www.coex.co.kr/exhibitions/2026-%ec%84%9c%ec%9a%b8%ea%b5%ad%ec%a0%9c%eb%b0%9c%eb%aa%85%ec%a0%84%ec%8b%9c%ed%9a%8c/?var_page=1&search_start_date=2026.12.03&search_end_date=2027.01.03&list_type=LIST",
     "created_at": "2026-12-02"
   },
   {
-    "id": "07f423f7-5f59-5cb0-a81d-8817a5be59f4",
+    "id": "60cb2f62-26be-5a32-a144-aa9201440869",
     "title": "2026 대한민국발명특허대전",
     "image_url": "https://www.coex.co.kr/wp-content/uploads/2026/01/2026-서울전-배너_국문-610x610-1.jpg",
     "description": "",
@@ -24,11 +24,11 @@
     "end_date": "2026-12-05",
     "fee": null,
     "source": "COEX",
-    "original_url": "https://www.coex.co.kr/exhibitions/2026-%eb%8c%80%ed%95%9c%eb%af%bc%ea%b5%ad%eb%b0%9c%eb%aa%85%ed%8a%b9%ed%97%88%eb%8c%80%ec%a0%84/?var_page=1&search_start_date=2026.12.02&search_end_date=2027.01.02&list_type=LIST",
+    "original_url": "https://www.coex.co.kr/exhibitions/2026-%eb%8c%80%ed%95%9c%eb%af%bc%ea%b5%ad%eb%b0%9c%eb%aa%85%ed%8a%b9%ed%97%88%eb%8c%80%ec%a0%84/?var_page=1&search_start_date=2026.12.03&search_end_date=2027.01.03&list_type=LIST",
     "created_at": "2026-12-02"
   },
   {
-    "id": "d7433bdc-47de-5c0e-85ac-776170c76c4e",
+    "id": "0c4edabe-46cc-536d-827f-fa21fb936914",
     "title": "2026 상표·디자인권展",
     "image_url": "https://www.coex.co.kr/wp-content/uploads/2026/01/2026-서울전-배너_국문-610x610-1.jpg",
     "description": "",
@@ -38,11 +38,11 @@
     "end_date": "2026-12-05",
     "fee": null,
     "source": "COEX",
-    "original_url": "https://www.coex.co.kr/exhibitions/2026-%ec%83%81%ed%91%9c%c2%b7%eb%94%94%ec%9e%90%ec%9d%b8%ea%b6%8c%e5%b1%95/?var_page=1&search_start_date=2026.12.02&search_end_date=2027.01.02&list_type=LIST",
+    "original_url": "https://www.coex.co.kr/exhibitions/2026-%ec%83%81%ed%91%9c%c2%b7%eb%94%94%ec%9e%90%ec%9d%b8%ea%b6%8c%e5%b1%95/?var_page=1&search_start_date=2026.12.03&search_end_date=2027.01.03&list_type=LIST",
     "created_at": "2026-12-02"
   },
   {
-    "id": "94570032-849c-52fe-a135-d113488f8fbf",
+    "id": "5e33cea0-d37d-5692-b2e7-8de25d4c1471",
     "title": "2026 월드 웹툰 페스티벌",
     "image_url": "https://www.coex.co.kr/wp-content/uploads/2026/08/WEFE_키비주얼_1080x1080.png",
     "description": "",
@@ -52,11 +52,11 @@
     "end_date": "2026-12-06",
     "fee": null,
     "source": "COEX",
-    "original_url": "https://www.coex.co.kr/exhibitions/2026-%ec%9b%94%eb%93%9c-%ec%9b%b9%ed%88%b0-%ed%8e%98%ec%8a%a4%ed%8b%b0%eb%b2%8c/?var_page=1&search_start_date=2026.12.02&search_end_date=2027.01.02&list_type=LIST",
+    "original_url": "https://www.coex.co.kr/exhibitions/2026-%ec%9b%94%eb%93%9c-%ec%9b%b9%ed%88%b0-%ed%8e%98%ec%8a%a4%ed%8b%b0%eb%b2%8c/?var_page=1&search_start_date=2026.12.03&search_end_date=2027.01.03&list_type=LIST",
     "created_at": "2026-12-02"
   },
   {
-    "id": "79dbd018-c4c4-597c-8c75-22bc0dd1f547",
+    "id": "cd9ba9b6-148b-5106-90d0-0bba4e289c1f",
     "title": "제11회 대한민국 소프트웨어 대전, 소프트웨이브 2026",
     "image_url": "https://www.coex.co.kr/wp-content/uploads/2025/03/소프트웨이브2026_26년도-코엑스웹배너_261119-2.png",
     "description": "",
@@ -66,11 +66,81 @@
     "end_date": "2026-12-04",
     "fee": null,
     "source": "COEX",
-    "original_url": "https://www.coex.co.kr/exhibitions/%ec%a0%9c11%ed%9a%8c-%eb%8c%80%ed%95%9c%eb%af%bc%ea%b5%ad-%ec%86%8c%ed%94%84%ed%8a%b8%ec%9b%a8%ec%96%b4-%eb%8c%80%ec%a0%84-%ec%86%8c%ed%94%84%ed%8a%b8%ec%9b%a8%ec%9d%b4%eb%b8%8c-2026/?var_page=1&search_start_date=2026.12.02&search_end_date=2027.01.02&list_type=LIST",
+    "original_url": "https://www.coex.co.kr/exhibitions/%ec%a0%9c11%ed%9a%8c-%eb%8c%80%ed%95%9c%eb%af%bc%ea%b5%ad-%ec%86%8c%ed%94%84%ed%8a%b8%ec%9b%a8%ec%96%b4-%eb%8c%80%ec%a0%84-%ec%86%8c%ed%94%84%ed%8a%b8%ec%9b%a8%ec%9d%b4%eb%b8%8c-2026/?var_page=1&search_start_date=2026.12.03&search_end_date=2027.01.03&list_type=LIST",
     "created_at": "2026-12-02"
   },
   {
-    "id": "990be4b2-00d8-5527-8ae5-6d6cf17c7c30",
+    "id": "1d46fc69-3281-583a-8be4-ac1887dd79a7",
+    "title": "부산과학문화상 시상제",
+    "image_url": "https://www.bexco.co.kr/resources/_Img/Contents/event_noimg02.jpg",
+    "description": "",
+    "venue": "BEXCO",
+    "location": "부산시 해운대구 APEC로",
+    "start_date": "2026-12-02",
+    "end_date": "2026-12-02",
+    "fee": null,
+    "source": "BEXCO",
+    "original_url": "https://www.bexco.co.kr/kor/CMS/EventScheduleMgr/view.do?mCode=MN214&page=3&&event_seq=16937",
+    "created_at": "2026-12-02"
+  },
+  {
+    "id": "7a17bddd-16f0-58a0-afbf-5412905edf49",
+    "title": "AIELP( AI Executive Leadership Program)12주(12월)",
+    "image_url": "https://www.bexco.co.kr/resources/_Img/Contents/event_noimg02.jpg",
+    "description": "",
+    "venue": "BEXCO",
+    "location": "부산시 해운대구 APEC로",
+    "start_date": "2026-12-02",
+    "end_date": "2026-12-02",
+    "fee": null,
+    "source": "BEXCO",
+    "original_url": "https://www.bexco.co.kr/kor/CMS/EventScheduleMgr/view.do?mCode=MN214&page=3&&event_seq=16947",
+    "created_at": "2026-12-02"
+  },
+  {
+    "id": "ea590d76-41d4-5822-883c-d3d481bbe697",
+    "title": "2026 KBO ACADEMY(유소년 지도자 역량강화 세미나)",
+    "image_url": "https://www.bexco.co.kr/resources/_Img/Contents/event_noimg02.jpg",
+    "description": "",
+    "venue": "BEXCO",
+    "location": "부산시 해운대구 APEC로",
+    "start_date": "2026-12-02",
+    "end_date": "2026-12-02",
+    "fee": null,
+    "source": "BEXCO",
+    "original_url": "https://www.bexco.co.kr/kor/CMS/EventScheduleMgr/view.do?mCode=MN214&page=3&&event_seq=16948",
+    "created_at": "2026-12-02"
+  },
+  {
+    "id": "64673f13-648f-573c-afb4-179dc598bf33",
+    "title": "5G-A 융합서비스 테스트베드 4분기 운영위원회",
+    "image_url": "https://www.bexco.co.kr/resources/_Img/Contents/event_noimg02.jpg",
+    "description": "",
+    "venue": "BEXCO",
+    "location": "부산시 해운대구 APEC로",
+    "start_date": "2026-12-02",
+    "end_date": "2026-12-02",
+    "fee": null,
+    "source": "BEXCO",
+    "original_url": "https://www.bexco.co.kr/kor/CMS/EventScheduleMgr/view.do?mCode=MN214&page=3&&event_seq=16949",
+    "created_at": "2026-12-02"
+  },
+  {
+    "id": "34a25c73-71a1-5530-8fee-9557c31d18a3",
+    "title": "부산대 80주년 기부자의 밤",
+    "image_url": "https://www.bexco.co.kr/resources/_Img/Contents/event_noimg03.jpg",
+    "description": "",
+    "venue": "BEXCO",
+    "location": "부산시 해운대구 APEC로",
+    "start_date": "2026-12-02",
+    "end_date": "2026-12-02",
+    "fee": null,
+    "source": "BEXCO",
+    "original_url": "https://www.bexco.co.kr/kor/CMS/EventScheduleMgr/view.do?mCode=MN214&page=3&&event_seq=16952",
+    "created_at": "2026-12-02"
+  },
+  {
+    "id": "4f7ac8f3-da21-51b6-866a-3cd913f21234",
     "title": "2026 AI × 바이오 융합기술 파트너링데이",
     "image_url": "https://www.coex.co.kr/wp-content/uploads/2026/11/시공아이피씨-홈페이지-엠블렘_제출용.jpg",
     "description": "",
@@ -80,7 +150,35 @@
     "end_date": "2026-12-03",
     "fee": null,
     "source": "COEX",
-    "original_url": "https://www.coex.co.kr/exhibitions/2026-ai-x-%eb%b0%94%ec%9d%b4%ec%98%a4-%ec%9c%b5%ed%95%a9%ea%b8%b0%ec%88%a0-%ed%8c%8c%ed%8a%b8%eb%84%88%eb%a7%81%eb%8d%b0%ec%9d%b4/?var_page=1&search_start_date=2026.12.02&search_end_date=2027.01.02&list_type=LIST",
+    "original_url": "https://www.coex.co.kr/exhibitions/2026-ai-x-%eb%b0%94%ec%9d%b4%ec%98%a4-%ec%9c%b5%ed%95%a9%ea%b8%b0%ec%88%a0-%ed%8c%8c%ed%8a%b8%eb%84%88%eb%a7%81%eb%8d%b0%ec%9d%b4/?var_page=1&search_start_date=2026.12.03&search_end_date=2027.01.03&list_type=LIST",
+    "created_at": "2026-12-02"
+  },
+  {
+    "id": "22bc3bea-5b54-5189-b88f-ef5e52153497",
+    "title": "아람북스 대강연회 <서울대학교 신종호 교수 초청강연>",
+    "image_url": "https://www.bexco.co.kr/resources/_Img/Contents/event_noimg02.jpg",
+    "description": "",
+    "venue": "BEXCO",
+    "location": "부산시 해운대구 APEC로",
+    "start_date": "2026-12-03",
+    "end_date": "2026-12-03",
+    "fee": null,
+    "source": "BEXCO",
+    "original_url": "https://www.bexco.co.kr/kor/CMS/EventScheduleMgr/view.do?mCode=MN214&&event_seq=16938",
+    "created_at": "2026-12-02"
+  },
+  {
+    "id": "7287f102-a1e7-5c8b-a315-f75d2fed80b3",
+    "title": "2026 K-LNG 신규 CI 선포식",
+    "image_url": "https://www.bexco.co.kr/resources/_Img/Contents/event_noimg02.jpg",
+    "description": "",
+    "venue": "BEXCO",
+    "location": "부산시 해운대구 APEC로",
+    "start_date": "2026-12-03",
+    "end_date": "2026-12-03",
+    "fee": null,
+    "source": "BEXCO",
+    "original_url": "https://www.bexco.co.kr/kor/CMS/EventScheduleMgr/view.do?mCode=MN214&&event_seq=16939",
     "created_at": "2026-12-02"
   },
   {
@@ -112,7 +210,35 @@
     "created_at": "2026-12-02"
   },
   {
-    "id": "55cabf9e-1bcc-574f-ad6e-21d23fa3d06b",
+    "id": "0466db5d-bb83-5007-b70c-1014e4a942f5",
+    "title": "연말 직원 교육 및 강의",
+    "image_url": "https://www.bexco.co.kr/resources/_Img/Contents/event_noimg02.jpg",
+    "description": "",
+    "venue": "BEXCO",
+    "location": "부산시 해운대구 APEC로",
+    "start_date": "2026-12-04",
+    "end_date": "2026-12-04",
+    "fee": null,
+    "source": "BEXCO",
+    "original_url": "https://www.bexco.co.kr/kor/CMS/EventScheduleMgr/view.do?mCode=MN214&&event_seq=16950",
+    "created_at": "2026-12-02"
+  },
+  {
+    "id": "fdae2bbf-d916-5fe4-bf3c-208e4eb312c7",
+    "title": "2026 부울경관광벤처페스티벌",
+    "image_url": "https://www.bexco.co.kr/resources/_Img/Contents/event_noimg02.jpg",
+    "description": "",
+    "venue": "BEXCO",
+    "location": "부산시 해운대구 APEC로",
+    "start_date": "2026-12-04",
+    "end_date": "2026-12-04",
+    "fee": null,
+    "source": "BEXCO",
+    "original_url": "https://www.bexco.co.kr/kor/CMS/EventScheduleMgr/view.do?mCode=MN214&&event_seq=16953",
+    "created_at": "2026-12-02"
+  },
+  {
+    "id": "1e196758-24bb-57a3-8bc6-218d75989152",
     "title": "유학네트 유학박람회",
     "image_url": "https://www.coex.co.kr/wp-content/uploads/2026/11/유학-박람회-안내-포스터-1-1.png",
     "description": "",
@@ -122,11 +248,11 @@
     "end_date": "2026-12-05",
     "fee": null,
     "source": "COEX",
-    "original_url": "https://www.coex.co.kr/exhibitions/%ec%9c%a0%ed%95%99%eb%84%a4%ed%8a%b8-%ec%9c%a0%ed%95%99%eb%b0%95%eb%9e%8c%ed%9a%8c-8/?var_page=1&search_start_date=2026.12.02&search_end_date=2027.01.02&list_type=LIST",
+    "original_url": "https://www.coex.co.kr/exhibitions/%ec%9c%a0%ed%95%99%eb%84%a4%ed%8a%b8-%ec%9c%a0%ed%95%99%eb%b0%95%eb%9e%8c%ed%9a%8c-8/?var_page=1&search_start_date=2026.12.03&search_end_date=2027.01.03&list_type=LIST",
     "created_at": "2026-12-02"
   },
   {
-    "id": "77e4bd29-3569-5cbf-8a23-56fb63e47bc4",
+    "id": "0d408a53-8dc1-5ef2-afdb-2b890790d42d",
     "title": "2027 유웨이 유학 박람회",
     "image_url": "https://www.coex.co.kr/wp-content/uploads/2026/11/홈페이지용-610-x-610-px.jpg",
     "description": "",
@@ -136,11 +262,11 @@
     "end_date": "2026-12-06",
     "fee": null,
     "source": "COEX",
-    "original_url": "https://www.coex.co.kr/exhibitions/2027-%ec%9c%a0%ec%9b%a8%ec%9d%b4-%ec%9c%a0%ed%95%99-%eb%b0%95%eb%9e%8c%ed%9a%8c/?var_page=1&search_start_date=2026.12.02&search_end_date=2027.01.02&list_type=LIST",
+    "original_url": "https://www.coex.co.kr/exhibitions/2027-%ec%9c%a0%ec%9b%a8%ec%9d%b4-%ec%9c%a0%ed%95%99-%eb%b0%95%eb%9e%8c%ed%9a%8c/?var_page=1&search_start_date=2026.12.03&search_end_date=2027.01.03&list_type=LIST",
     "created_at": "2026-12-02"
   },
   {
-    "id": "ecc6c962-67d8-5607-8ffc-067f4e45a660",
+    "id": "8e4c7898-a040-592a-89c3-7ed762f1a728",
     "title": "제438회 웨덱스 웨딩박람회",
     "image_url": "https://www.coex.co.kr/wp-content/uploads/2026/11/2026-웨딩박람회_엠블럼_1-1.jpg",
     "description": "",
@@ -150,7 +276,63 @@
     "end_date": "2026-12-06",
     "fee": null,
     "source": "COEX",
-    "original_url": "https://www.coex.co.kr/exhibitions/%ec%a0%9c438%ed%9a%8c-%ec%9b%a8%eb%8d%b1%ec%8a%a4-%ec%9b%a8%eb%94%a9%eb%b0%95%eb%9e%8c%ed%9a%8c/?var_page=1&search_start_date=2026.12.02&search_end_date=2027.01.02&list_type=LIST",
+    "original_url": "https://www.coex.co.kr/exhibitions/%ec%a0%9c438%ed%9a%8c-%ec%9b%a8%eb%8d%b1%ec%8a%a4-%ec%9b%a8%eb%94%a9%eb%b0%95%eb%9e%8c%ed%9a%8c/?var_page=1&search_start_date=2026.12.03&search_end_date=2027.01.03&list_type=LIST",
+    "created_at": "2026-12-02"
+  },
+  {
+    "id": "2d0dcfe9-28c7-5318-8e4e-cfcc2be6ceaa",
+    "title": "대우마리나 1,2차 재건축정비사업 조합설립 창립총회",
+    "image_url": "https://www.bexco.co.kr/resources/_Img/Contents/event_noimg02.jpg",
+    "description": "",
+    "venue": "BEXCO",
+    "location": "부산시 해운대구 APEC로",
+    "start_date": "2026-12-05",
+    "end_date": "2026-12-05",
+    "fee": null,
+    "source": "BEXCO",
+    "original_url": "https://www.bexco.co.kr/kor/CMS/EventScheduleMgr/view.do?mCode=MN214&&event_seq=16940",
+    "created_at": "2026-12-02"
+  },
+  {
+    "id": "4392801d-2d08-5114-a033-200c5845ae3c",
+    "title": "디스코 네트워킹 데이 IN 부산",
+    "image_url": "https://www.bexco.co.kr/resources/_Img/Contents/event_noimg02.jpg",
+    "description": "",
+    "venue": "BEXCO",
+    "location": "부산시 해운대구 APEC로",
+    "start_date": "2026-12-05",
+    "end_date": "2026-12-05",
+    "fee": null,
+    "source": "BEXCO",
+    "original_url": "https://www.bexco.co.kr/kor/CMS/EventScheduleMgr/view.do?mCode=MN214&&event_seq=16941",
+    "created_at": "2026-12-02"
+  },
+  {
+    "id": "a055bbfb-3482-5a78-bcb8-6a8ff6db179d",
+    "title": "부산 아소비큐미르 사업설명회",
+    "image_url": "https://www.bexco.co.kr/resources/_Img/Contents/event_noimg02.jpg",
+    "description": "",
+    "venue": "BEXCO",
+    "location": "부산시 해운대구 APEC로",
+    "start_date": "2026-12-05",
+    "end_date": "2026-12-05",
+    "fee": null,
+    "source": "BEXCO",
+    "original_url": "https://www.bexco.co.kr/kor/CMS/EventScheduleMgr/view.do?mCode=MN214&&event_seq=16943",
+    "created_at": "2026-12-02"
+  },
+  {
+    "id": "f69ea0fb-4d23-5614-8560-d1d8bde03897",
+    "title": "Google for Education DX 로드쇼",
+    "image_url": "https://www.bexco.co.kr/resources/_Img/Contents/event_noimg02.jpg",
+    "description": "",
+    "venue": "BEXCO",
+    "location": "부산시 해운대구 APEC로",
+    "start_date": "2026-12-05",
+    "end_date": "2026-12-05",
+    "fee": null,
+    "source": "BEXCO",
+    "original_url": "https://www.bexco.co.kr/kor/CMS/EventScheduleMgr/view.do?mCode=MN214&&event_seq=16944",
     "created_at": "2026-12-02"
   },
   {
@@ -182,6 +364,48 @@
     "created_at": "2026-12-02"
   },
   {
+    "id": "1ef1f337-385d-5084-880f-f3a7e04a5041",
+    "title": "알파베러 부산세미나",
+    "image_url": "https://www.bexco.co.kr/resources/_Img/Contents/event_noimg02.jpg",
+    "description": "",
+    "venue": "BEXCO",
+    "location": "부산시 해운대구 APEC로",
+    "start_date": "2026-12-06",
+    "end_date": "2026-12-06",
+    "fee": null,
+    "source": "BEXCO",
+    "original_url": "https://www.bexco.co.kr/kor/CMS/EventScheduleMgr/view.do?mCode=MN214&&event_seq=16945",
+    "created_at": "2026-12-02"
+  },
+  {
+    "id": "6996f7fa-09e6-57c3-92bb-38c710832903",
+    "title": "12월 시스루 얼라이너 오프라인 생역학 세미나",
+    "image_url": "https://www.bexco.co.kr/resources/_Img/Contents/event_noimg02.jpg",
+    "description": "",
+    "venue": "BEXCO",
+    "location": "부산시 해운대구 APEC로",
+    "start_date": "2026-12-06",
+    "end_date": "2026-12-06",
+    "fee": null,
+    "source": "BEXCO",
+    "original_url": "https://www.bexco.co.kr/kor/CMS/EventScheduleMgr/view.do?mCode=MN214&page=2&&event_seq=16946",
+    "created_at": "2026-12-02"
+  },
+  {
+    "id": "19f037a5-dc63-56bb-9f5d-31aa4a352c74",
+    "title": "2026년 대한약물영양의학회 부산학술대회",
+    "image_url": "https://www.bexco.co.kr/resources/_Img/Contents/event_noimg02.jpg",
+    "description": "",
+    "venue": "BEXCO",
+    "location": "부산시 해운대구 APEC로",
+    "start_date": "2026-12-06",
+    "end_date": "2026-12-06",
+    "fee": null,
+    "source": "BEXCO",
+    "original_url": "https://www.bexco.co.kr/kor/CMS/EventScheduleMgr/view.do?mCode=MN214&page=2&&event_seq=16951",
+    "created_at": "2026-12-02"
+  },
+  {
     "id": "cf1b54e9-4dcf-5ac3-9386-e075538be488",
     "title": "한국관광대학교 수시 2차 면접고사",
     "image_url": "https://cdn.coexmagok.co.kr/wp-content/uploads/2026/08/한국관광대학교-수시-2차-면접고사-엠블럼.jpg",
@@ -196,7 +420,7 @@
     "created_at": "2026-12-02"
   },
   {
-    "id": "4e100d58-ed16-5389-b590-ab14a3760f5e",
+    "id": "20ab2d2c-4142-5631-9394-747c6c9fdb28",
     "title": "2026년 메가프로젝트 AIDC 정책․기술 컨퍼런스",
     "image_url": "https://www.coex.co.kr/wp-content/uploads/2026/11/2026-메가프로젝트_AIDC-기술-컨퍼런스_웹배너.jpg",
     "description": "",
@@ -206,11 +430,11 @@
     "end_date": "2026-12-08",
     "fee": null,
     "source": "COEX",
-    "original_url": "https://www.coex.co.kr/exhibitions/2026%eb%85%84-%eb%a9%94%ea%b0%80%ed%94%84%eb%a1%9c%ec%a0%9d%ed%8a%b8-aidc-%ec%a0%95%ec%b1%85%e2%80%a4%ea%b8%b0%ec%88%a0-%ec%bb%a8%ed%8d%bc%eb%9f%b0%ec%8a%a4/?var_page=1&search_start_date=2026.12.02&search_end_date=2027.01.02&list_type=LIST",
+    "original_url": "https://www.coex.co.kr/exhibitions/2026%eb%85%84-%eb%a9%94%ea%b0%80%ed%94%84%eb%a1%9c%ec%a0%9d%ed%8a%b8-aidc-%ec%a0%95%ec%b1%85%e2%80%a4%ea%b8%b0%ec%88%a0-%ec%bb%a8%ed%8d%bc%eb%9f%b0%ec%8a%a4/?var_page=1&search_start_date=2026.12.03&search_end_date=2027.01.03&list_type=LIST",
     "created_at": "2026-12-02"
   },
   {
-    "id": "865fb789-fa56-5b47-9ab5-cac5b854e3f5",
+    "id": "25ca8697-0e98-5a14-91a0-258f55ff8573",
     "title": "컴업 2026",
     "image_url": "https://www.coex.co.kr/wp-content/uploads/2026/07/KakaoTalk_20260714_171059124-JiHee.jpg",
     "description": "",
@@ -220,11 +444,11 @@
     "end_date": "2026-12-11",
     "fee": null,
     "source": "COEX",
-    "original_url": "https://www.coex.co.kr/exhibitions/%ec%bb%b4%ec%97%85-2026/?var_page=1&search_start_date=2026.12.02&search_end_date=2027.01.02&list_type=LIST",
+    "original_url": "https://www.coex.co.kr/exhibitions/%ec%bb%b4%ec%97%85-2026/?var_page=1&search_start_date=2026.12.03&search_end_date=2027.01.03&list_type=LIST",
     "created_at": "2026-12-02"
   },
   {
-    "id": "c96f4dc5-b55b-5102-8ea1-67ee207f6215",
+    "id": "a1da86c1-5cf7-558f-af34-84bade2be051",
     "title": "2026 코리아 테크 페스티벌",
     "image_url": "https://www.coex.co.kr/wp-content/uploads/2026/10/2026-코리아-테크-페스티벌_코엑스-홈페이지-엠블럼09.30_용량축소.jpg",
     "description": "",
@@ -234,7 +458,7 @@
     "end_date": "2026-12-11",
     "fee": null,
     "source": "COEX",
-    "original_url": "https://www.coex.co.kr/exhibitions/2026-%ec%bd%94%eb%a6%ac%ec%95%84-%ed%85%8c%ed%81%ac-%ed%8e%98%ec%8a%a4%ed%8b%b0%eb%b2%8c/?var_page=1&search_start_date=2026.12.02&search_end_date=2027.01.02&list_type=LIST",
+    "original_url": "https://www.coex.co.kr/exhibitions/2026-%ec%bd%94%eb%a6%ac%ec%95%84-%ed%85%8c%ed%81%ac-%ed%8e%98%ec%8a%a4%ed%8b%b0%eb%b2%8c/?var_page=1&search_start_date=2026.12.03&search_end_date=2027.01.03&list_type=LIST",
     "created_at": "2026-12-02"
   },
   {
@@ -263,6 +487,20 @@
     "fee": null,
     "source": "SETEC",
     "original_url": "https://www.setec.or.kr/front/schedule/view.do?sIdx=2308",
+    "created_at": "2026-12-02"
+  },
+  {
+    "id": "008c93c1-344a-5ed8-8f2f-efc9d385144b",
+    "title": "2026 부산 핸드메이드페어 윈터",
+    "image_url": "https://www.bexco.co.kr/resources/_Img/Contents/event_noimg01.jpg",
+    "description": "",
+    "venue": "BEXCO",
+    "location": "부산시 해운대구 APEC로",
+    "start_date": "2026-12-11",
+    "end_date": "2026-12-13",
+    "fee": null,
+    "source": "BEXCO",
+    "original_url": "https://www.bexco.co.kr/kor/CMS/EventScheduleMgr/view.do?mCode=MN214&page=2&&event_seq=15800",
     "created_at": "2026-12-02"
   },
   {
@@ -308,6 +546,20 @@
     "created_at": "2026-12-02"
   },
   {
+    "id": "1da08fea-de7b-538d-a118-2ef6e4d99233",
+    "title": "부산교육한마당",
+    "image_url": "https://www.bexco.co.kr/resources/_Img/Contents/event_noimg01.jpg",
+    "description": "",
+    "venue": "BEXCO",
+    "location": "부산시 해운대구 APEC로",
+    "start_date": "2026-12-18",
+    "end_date": "2026-12-19",
+    "fee": null,
+    "source": "BEXCO",
+    "original_url": "https://www.bexco.co.kr/kor/CMS/EventScheduleMgr/view.do?mCode=MN214&page=2&&event_seq=16846",
+    "created_at": "2026-12-02"
+  },
+  {
     "id": "9473d300-a044-5354-bcfb-3902fe74c89f",
     "title": "KCNI 2026 in conjunction with the Annual Congress of KSIN",
     "image_url": "https://cdn.coexmagok.co.kr/wp-content/uploads/2026/10/28150024/KCNI-2026_%EC%BD%94%EC%97%91%EC%8A%A4-%EB%A7%88%EA%B3%A1-%EB%B0%B0%EB%84%88.jpg",
@@ -333,6 +585,34 @@
     "fee": null,
     "source": "SETEC",
     "original_url": "https://www.setec.or.kr/front/schedule/view.do?sIdx=2309",
+    "created_at": "2026-12-02"
+  },
+  {
+    "id": "07686707-8fee-545d-9409-29fe10179f47",
+    "title": "우수중소기업 및 농특산품 선물 박람회(12월)",
+    "image_url": "https://www.bexco.co.kr/resources/_Img/Contents/event_noimg03.jpg",
+    "description": "",
+    "venue": "BEXCO",
+    "location": "부산시 해운대구 APEC로",
+    "start_date": "2026-12-24",
+    "end_date": "2026-12-28",
+    "fee": null,
+    "source": "BEXCO",
+    "original_url": "https://www.bexco.co.kr/kor/CMS/EventScheduleMgr/view.do?mCode=MN214&page=3&&event_seq=16388",
+    "created_at": "2026-12-02"
+  },
+  {
+    "id": "faac7589-6f01-5c83-a967-6f4b10d00981",
+    "title": "제39회 부산 드림 베이비페어",
+    "image_url": "https://www.bexco.co.kr/resources/_Img/Contents/event_noimg01.jpg",
+    "description": "",
+    "venue": "BEXCO",
+    "location": "부산시 해운대구 APEC로",
+    "start_date": "2026-12-24",
+    "end_date": "2026-12-27",
+    "fee": null,
+    "source": "BEXCO",
+    "original_url": "https://www.bexco.co.kr/kor/CMS/EventScheduleMgr/view.do?mCode=MN214&page=3&&event_seq=15799",
     "created_at": "2026-12-02"
   },
   {
@@ -389,6 +669,20 @@
     "fee": null,
     "source": "SETEC",
     "original_url": "https://www.setec.or.kr/front/schedule/view.do?sIdx=2296",
+    "created_at": "2026-12-02"
+  },
+  {
+    "id": "fcaa797a-b819-580f-9ffc-3616d1a36a2d",
+    "title": "일광 노르웨이숲 오션포레 입주박람회",
+    "image_url": "https://www.bexco.co.kr/resources/_Img/Contents/event_noimg03.jpg",
+    "description": "",
+    "venue": "BEXCO",
+    "location": "부산시 해운대구 APEC로",
+    "start_date": "2027-01-15",
+    "end_date": "2027-01-17",
+    "fee": null,
+    "source": "BEXCO",
+    "original_url": "https://www.bexco.co.kr/kor/CMS/EventScheduleMgr/view.do?mCode=MN214&page=3&&event_seq=16848",
     "created_at": "2026-12-02"
   },
   {
