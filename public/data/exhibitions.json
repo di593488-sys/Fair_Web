@@ -11,7 +11,7 @@
     "fee": null,
     "source": "COEX",
     "original_url": "https://www.coex.co.kr/exhibitions/2026-%ea%b0%95%eb%82%a8%ec%95%84%ec%9d%b4%ec%a6%88-%eb%af%b8%eb%94%94%ec%96%b4-%ec%9c%88%ed%84%b0%ed%8e%98%ec%8a%a4%ed%83%80/?var_page=1&search_start_date=2026.12.24&search_end_date=2027.01.24&list_type=LIST",
-    "created_at": "2026-12-23"
+    "created_at": "2026-12-24"
   },
   {
     "id": "b822dfc4-fc50-5054-a702-c3a3273497e2",
@@ -25,7 +25,7 @@
     "fee": null,
     "source": "COEX",
     "original_url": "https://www.coex.co.kr/exhibitions/%ec%84%a4%eb%a7%9e%ec%9d%b4-%eb%aa%85%ec%a0%88%ec%84%a0%eb%ac%bc%ec%a0%84-4/?var_page=1&search_start_date=2026.12.24&search_end_date=2027.01.24&list_type=LIST",
-    "created_at": "2026-12-23"
+    "created_at": "2026-12-24"
   },
   {
     "id": "9983abf6-862f-53e9-b207-8a67e501ef82",
@@ -39,7 +39,7 @@
     "fee": null,
     "source": "COEX",
     "original_url": "https://www.coex.co.kr/exhibitions/2026%ec%84%9c%ec%9a%b8%ec%95%84%ed%8a%b8%ec%87%bc/?var_page=1&search_start_date=2026.12.24&search_end_date=2027.01.24&list_type=LIST",
-    "created_at": "2026-12-23"
+    "created_at": "2026-12-24"
   },
   {
     "id": "0163e4e3-db5f-5360-86da-dbadefa6510d",
@@ -53,7 +53,7 @@
     "fee": null,
     "source": "COEX",
     "original_url": "https://www.coex.co.kr/exhibitions/%ec%97%85%eb%9d%bc%ec%9d%b4%ec%a7%95-%ed%8e%98%ec%8a%a4%ed%83%80-vol-2/?var_page=1&search_start_date=2026.12.24&search_end_date=2027.01.24&list_type=LIST",
-    "created_at": "2026-12-23"
+    "created_at": "2026-12-24"
   },
   {
     "id": "1d51d2ff-af72-5c5d-9259-ca694fcac010",
@@ -67,49 +67,7 @@
     "fee": null,
     "source": "COEX",
     "original_url": "https://www.coex.co.kr/exhibitions/%ec%84%9c%ec%9a%b8%ec%9d%bc%eb%9f%ac%ec%8a%a4%ed%8a%b8%eb%a0%88%ec%9d%b4%ec%85%98%ed%8e%98%ec%96%b4v-22/?var_page=1&search_start_date=2026.12.24&search_end_date=2027.01.24&list_type=LIST",
-    "created_at": "2026-12-23"
-  },
-  {
-    "id": "173141b3-bf09-5ca6-977f-c5bd19a3fca8",
-    "title": "공룡&파충류 박람회",
-    "image_url": "https://www.kintex.com/imageView.do?atchmnflNo=469458&fileseq=1",
-    "description": "",
-    "venue": "전시홀 6B",
-    "location": "경기도 고양시 일산서구",
-    "start_date": "2026-12-25",
-    "end_date": "2026-12-27",
-    "fee": null,
-    "source": "KINTEX",
-    "original_url": "https://www.kintex.com/web/ko/event/view.do?seq=26051501",
-    "created_at": "2026-12-23"
-  },
-  {
-    "id": "bcb19ca6-53f0-5350-b984-8f016dd496b5",
-    "title": "비템포 코리아 2026",
-    "image_url": "https://www.kintex.com/imageView.do?atchmnflNo=469383&fileseq=2",
-    "description": "",
-    "venue": "전시홀 7",
-    "location": "경기도 고양시 일산서구",
-    "start_date": "2026-12-25",
-    "end_date": "2026-12-27",
-    "fee": null,
-    "source": "KINTEX",
-    "original_url": "https://www.kintex.com/web/ko/event/view.do?seq=26101305",
-    "created_at": "2026-12-23"
-  },
-  {
-    "id": "88b13826-6009-5c8a-ade9-e62095f5ae16",
-    "title": "제99회 국제친선을 위한 세계아동미술대회 우수작품 전시회",
-    "image_url": "https://www.kintex.com/imageView.do?atchmnflNo=469442&fileseq=3",
-    "description": "",
-    "venue": "전시홀 6A",
-    "location": "경기도 고양시 일산서구",
-    "start_date": "2026-12-25",
-    "end_date": "2026-12-27",
-    "fee": null,
-    "source": "KINTEX",
-    "original_url": "https://www.kintex.com/web/ko/event/view.do?seq=26111207",
-    "created_at": "2026-12-23"
+    "created_at": "2026-12-24"
   },
   {
     "id": "5f9db882-336b-5de2-abdc-5a133c2bade0",
@@ -123,7 +81,7 @@
     "fee": null,
     "source": "COEX",
     "original_url": "https://www.coex.co.kr/exhibitions/2026-%ec%bd%94%eb%a6%ac%ec%95%84-%eb%ae%a4%ec%a7%81-%ec%9c%84%eb%93%9c-%ed%81%b4%eb%9e%98%ec%8b%9d-%eb%8d%94-%ec%bc%80%ec%9d%b4%eb%a7%88%ec%8a%a4%ed%84%b0-2026-27-%eb%b0%95%ec%84%9c%ec%a7%84/?var_page=1&search_start_date=2026.12.24&search_end_date=2027.01.24&list_type=LIST",
-    "created_at": "2026-12-23"
+    "created_at": "2026-12-24"
   },
   {
     "id": "36c28187-a40a-5626-9e81-2498d96d822b",
@@ -137,7 +95,7 @@
     "fee": null,
     "source": "SETEC",
     "original_url": "https://www.setec.or.kr/front/schedule/view.do?sIdx=2323",
-    "created_at": "2026-12-23"
+    "created_at": "2026-12-24"
   },
   {
     "id": "0fcf17b1-6114-5f28-8abd-1bfe9b6d2075",
@@ -151,7 +109,7 @@
     "fee": null,
     "source": "COEX",
     "original_url": "https://www.coex.co.kr/exhibitions/hy-%ec%9c%a0%ed%95%99%eb%b0%95%eb%9e%8c%ed%9a%8c-5/?var_page=1&search_start_date=2026.12.24&search_end_date=2027.01.24&list_type=LIST",
-    "created_at": "2026-12-23"
+    "created_at": "2026-12-24"
   },
   {
     "id": "d1a47d8d-1da8-5cde-842a-c347e7b0f097",
@@ -165,7 +123,7 @@
     "fee": null,
     "source": "COEX",
     "original_url": "https://www.coex.co.kr/exhibitions/%ec%a0%9c440%ed%9a%8c-%ec%9b%a8%eb%8d%b1%ec%8a%a4-%ec%9b%a8%eb%94%a9%eb%b0%95%eb%9e%8c%ed%9a%8c/?var_page=1&search_start_date=2026.12.24&search_end_date=2027.01.24&list_type=LIST",
-    "created_at": "2026-12-23"
+    "created_at": "2026-12-24"
   },
   {
     "id": "15ff0c79-2a45-5e47-8c0d-a6bc358bb3bc",
@@ -179,7 +137,7 @@
     "fee": null,
     "source": "SETEC",
     "original_url": "https://www.setec.or.kr/front/schedule/view.do?sIdx=2297",
-    "created_at": "2026-12-23"
+    "created_at": "2026-12-24"
   },
   {
     "id": "757c75ab-259d-53e5-9986-107bf1040c89",
@@ -193,7 +151,7 @@
     "fee": null,
     "source": "COEX Magok",
     "original_url": "https://coexmagok.co.kr/exhibitions/%ec%95%84%ec%9d%b4%ed%8b%b0%ec%9b%a8%eb%94%a9%ed%98%bc%ec%88%98%eb%b0%95%eb%9e%8c%ed%9a%8c-7/",
-    "created_at": "2026-12-23"
+    "created_at": "2026-12-24"
   },
   {
     "id": "1367949b-7e96-52b6-80f3-2b41f0a791c0",
@@ -207,7 +165,7 @@
     "fee": null,
     "source": "COEX",
     "original_url": "https://www.coex.co.kr/exhibitions/2026-%ec%bd%94%eb%a6%ac%ec%95%84-%eb%ae%a4%ec%a7%81-%ec%9c%84%eb%93%9c-%ed%81%b4%eb%9e%98%ec%8b%9d-%eb%8d%94-%ec%bc%80%ec%9d%b4%eb%a7%88%ec%8a%a4%ed%84%b0-2026-27-%eb%b0%b1%ec%a7%80%ec%98%81/?var_page=1&search_start_date=2026.12.24&search_end_date=2027.01.24&list_type=LIST",
-    "created_at": "2026-12-23"
+    "created_at": "2026-12-24"
   },
   {
     "id": "cfd7e9cc-b42e-5d98-84c8-14fcc4640eb3",
@@ -221,7 +179,7 @@
     "fee": null,
     "source": "SETEC",
     "original_url": "https://www.setec.or.kr/front/schedule/view.do?sIdx=2296",
-    "created_at": "2026-12-23"
+    "created_at": "2026-12-24"
   },
   {
     "id": "4b6269c7-ca1c-5311-bd0f-a53a87c848b6",
@@ -235,21 +193,7 @@
     "fee": null,
     "source": "BEXCO",
     "original_url": "https://www.bexco.co.kr/kor/CMS/EventScheduleMgr/view.do?mCode=MN214&&event_seq=17032",
-    "created_at": "2026-12-23"
-  },
-  {
-    "id": "6cdec7a0-50d5-52b8-930d-b2dc8b995b48",
-    "title": "카운트다운 판타지 2026-2027",
-    "image_url": "https://www.kintex.com/imageView.do?atchmnflNo=469464&fileseq=1",
-    "description": "",
-    "venue": "전시홀 6C",
-    "location": "경기도 고양시 일산서구",
-    "start_date": "2026-12-31",
-    "end_date": "2027-01-01",
-    "fee": null,
-    "source": "KINTEX",
-    "original_url": "https://www.kintex.com/web/ko/event/view.do?seq=26121405",
-    "created_at": "2026-12-23"
+    "created_at": "2026-12-24"
   },
   {
     "id": "4d6937e7-54b0-5b76-bd75-be507611ba4d",
@@ -263,7 +207,7 @@
     "fee": null,
     "source": "COEX",
     "original_url": "https://www.coex.co.kr/exhibitions/2026-%ec%bd%94%eb%a6%ac%ec%95%84-%eb%ae%a4%ec%a7%81-%ec%9c%84%eb%93%9c-%ed%81%b4%eb%9e%98%ec%8b%9d-%eb%8d%94-%ec%bc%80%ec%9d%b4%eb%a7%88%ec%8a%a4%ed%84%b0-2026-27-%ec%97%a0%ec%94%a8%eb%8d%94/?var_page=1&search_start_date=2026.12.24&search_end_date=2027.01.24&list_type=LIST",
-    "created_at": "2026-12-23"
+    "created_at": "2026-12-24"
   },
   {
     "id": "afd35597-762a-5e1c-b871-226b9cbc4e79",
@@ -277,7 +221,7 @@
     "fee": null,
     "source": "COEX",
     "original_url": "https://www.coex.co.kr/exhibitions/2027%ed%95%99%eb%85%84%eb%8f%84-%ec%a0%95%ec%8b%9c-%ec%a0%84%eb%ac%b8%eb%8c%80%ed%95%99-%ec%9e%85%ed%95%99%ec%a0%95%eb%b3%b4%eb%b0%95%eb%9e%8c%ed%9a%8c/?var_page=1&search_start_date=2026.12.24&search_end_date=2027.01.24&list_type=LIST",
-    "created_at": "2026-12-23"
+    "created_at": "2026-12-24"
   },
   {
     "id": "c24f1fb9-2013-58a6-b342-bb8ea3361839",
@@ -291,21 +235,21 @@
     "fee": null,
     "source": "BEXCO",
     "original_url": "https://www.bexco.co.kr/kor/CMS/EventScheduleMgr/view.do?mCode=MN214&&event_seq=17036",
-    "created_at": "2026-12-23"
+    "created_at": "2026-12-24"
   },
   {
     "id": "eb52ec9d-cc25-55f0-9ac8-7622517e8889",
     "title": "edm세계유학박람회",
     "image_url": "https://www.coex.co.kr/wp-content/uploads/2026/12/코엑스-캘린더-이미지_600x600.png",
     "description": "",
-    "venue": "COEX",
+    "venue": "THE PLATZ",
     "location": "서울시 강남구 삼성동",
     "start_date": "2027-01-09",
     "end_date": "2027-01-10",
     "fee": null,
     "source": "COEX",
     "original_url": "https://www.coex.co.kr/exhibitions/edm%ec%84%b8%ea%b3%84%ec%9c%a0%ed%95%99%eb%b0%95%eb%9e%8c%ed%9a%8c-5/?var_page=1&search_start_date=2026.12.24&search_end_date=2027.01.24&list_type=LIST",
-    "created_at": "2026-12-23"
+    "created_at": "2026-12-24"
   },
   {
     "id": "7be14627-5355-5ec0-84cf-ec64f9f72f70",
@@ -319,21 +263,7 @@
     "fee": null,
     "source": "BEXCO",
     "original_url": "https://www.bexco.co.kr/kor/CMS/EventScheduleMgr/view.do?mCode=MN214&&event_seq=16997",
-    "created_at": "2026-12-23"
-  },
-  {
-    "id": "f02950cc-cf5c-57e9-84dd-0e27d073a27c",
-    "title": "코리아보드게임즈 패밀리 파크 2027",
-    "image_url": "https://www.kintex.com/imageView.do?atchmnflNo=469423&fileseq=2",
-    "description": "",
-    "venue": "전시홀 10A",
-    "location": "경기도 고양시 일산서구",
-    "start_date": "2027-01-15",
-    "end_date": "2027-01-24",
-    "fee": null,
-    "source": "KINTEX",
-    "original_url": "https://www.kintex.com/web/ko/event/view.do?seq=26091610",
-    "created_at": "2026-12-23"
+    "created_at": "2026-12-24"
   },
   {
     "id": "9dc160a1-fbe3-5d5f-b607-f749e174f90d",
@@ -347,7 +277,7 @@
     "fee": null,
     "source": "BEXCO",
     "original_url": "https://www.bexco.co.kr/kor/CMS/EventScheduleMgr/view.do?mCode=MN214&&event_seq=16848",
-    "created_at": "2026-12-23"
+    "created_at": "2026-12-24"
   },
   {
     "id": "9c8355bf-dc84-5023-82dd-cd8bf0f8ca7d",
@@ -361,7 +291,7 @@
     "fee": null,
     "source": "SETEC",
     "original_url": "https://www.setec.or.kr/front/schedule/view.do?sIdx=2350",
-    "created_at": "2026-12-23"
+    "created_at": "2026-12-24"
   },
   {
     "id": "baaea037-1ab1-524d-a0e3-3b17cbd18c30",
@@ -375,7 +305,7 @@
     "fee": null,
     "source": "SETEC",
     "original_url": "https://www.setec.or.kr/front/schedule/view.do?sIdx=2335",
-    "created_at": "2026-12-23"
+    "created_at": "2026-12-24"
   },
   {
     "id": "d484a2bb-2ccf-5b0c-9444-583911d842c0",
@@ -389,7 +319,7 @@
     "fee": null,
     "source": "SETEC",
     "original_url": "https://www.setec.or.kr/front/schedule/view.do?sIdx=2326",
-    "created_at": "2026-12-23"
+    "created_at": "2026-12-24"
   },
   {
     "id": "47452591-8506-5121-9640-e85c8df671e4",
@@ -403,7 +333,7 @@
     "fee": null,
     "source": "SETEC",
     "original_url": "https://www.setec.or.kr/front/schedule/view.do?sIdx=2333",
-    "created_at": "2026-12-23"
+    "created_at": "2026-12-24"
   },
   {
     "id": "17b970a8-1c0f-5807-9c47-469c5a10df27",
@@ -417,7 +347,7 @@
     "fee": null,
     "source": "COEX Magok",
     "original_url": "https://coexmagok.co.kr/exhibitions/2027%eb%85%84-%ec%a0%9c4%ed%9a%8c-%eb%8c%80%ed%95%9c%ed%98%88%ec%95%a1%ec%a7%88%ed%99%98%ec%a7%80%ec%a7%80%ec%b9%98%eb%a3%8c%ed%95%99%ed%9a%8c-%eb%8f%99%ea%b3%84%ed%95%99%ec%88%a0%eb%8c%80%ed%9a%8c/",
-    "created_at": "2026-12-23"
+    "created_at": "2026-12-24"
   },
   {
     "id": "3996b928-1830-5c93-be28-4fdad2c29da3",
@@ -431,7 +361,7 @@
     "fee": null,
     "source": "BEXCO",
     "original_url": "https://www.bexco.co.kr/kor/CMS/EventScheduleMgr/view.do?mCode=MN214&page=2&&event_seq=17007",
-    "created_at": "2026-12-23"
+    "created_at": "2026-12-24"
   },
   {
     "id": "92a89cbc-845b-5e34-82d3-00837047a5ed",
@@ -445,7 +375,7 @@
     "fee": null,
     "source": "SETEC",
     "original_url": "https://www.setec.or.kr/front/schedule/view.do?sIdx=2339",
-    "created_at": "2026-12-23"
+    "created_at": "2026-12-24"
   },
   {
     "id": "02b984d5-c479-5793-9f84-1455dd259d73",
@@ -459,7 +389,7 @@
     "fee": null,
     "source": "BEXCO",
     "original_url": "https://www.bexco.co.kr/kor/CMS/EventScheduleMgr/view.do?mCode=MN214&page=2&&event_seq=17008",
-    "created_at": "2026-12-23"
+    "created_at": "2026-12-24"
   },
   {
     "id": "4239fa4c-5025-55af-9d22-764d9d9a84a0",
@@ -473,7 +403,7 @@
     "fee": null,
     "source": "SETEC",
     "original_url": "https://www.setec.or.kr/front/schedule/view.do?sIdx=2345",
-    "created_at": "2026-12-23"
+    "created_at": "2026-12-24"
   },
   {
     "id": "cfb4e562-204f-5540-873a-24cf1093e38e",
@@ -487,7 +417,7 @@
     "fee": null,
     "source": "SETEC",
     "original_url": "https://www.setec.or.kr/front/schedule/view.do?sIdx=2330",
-    "created_at": "2026-12-23"
+    "created_at": "2026-12-24"
   },
   {
     "id": "aaba1883-f9d8-599e-8dbb-8ab22fb1e0b1",
@@ -501,7 +431,7 @@
     "fee": null,
     "source": "BEXCO",
     "original_url": "https://www.bexco.co.kr/kor/CMS/EventScheduleMgr/view.do?mCode=MN214&page=2&&event_seq=17009",
-    "created_at": "2026-12-23"
+    "created_at": "2026-12-24"
   },
   {
     "id": "6eaf7c21-da6a-5deb-aecb-3106af53f2e9",
@@ -515,7 +445,7 @@
     "fee": null,
     "source": "BEXCO",
     "original_url": "https://www.bexco.co.kr/kor/CMS/EventScheduleMgr/view.do?mCode=MN214&page=2&&event_seq=16956",
-    "created_at": "2026-12-23"
+    "created_at": "2026-12-24"
   },
   {
     "id": "902f5d39-3e49-5b99-b21d-0b52f100de61",
@@ -529,7 +459,7 @@
     "fee": null,
     "source": "SETEC",
     "original_url": "https://www.setec.or.kr/front/schedule/view.do?sIdx=2348",
-    "created_at": "2026-12-23"
+    "created_at": "2026-12-24"
   },
   {
     "id": "ffa642be-55a5-5ebe-b2b0-ea0f14794f3a",
@@ -543,7 +473,7 @@
     "fee": null,
     "source": "BEXCO",
     "original_url": "https://www.bexco.co.kr/kor/CMS/EventScheduleMgr/view.do?mCode=MN214&page=2&&event_seq=17010",
-    "created_at": "2026-12-23"
+    "created_at": "2026-12-24"
   },
   {
     "id": "3581c22f-ab4b-5f3e-ac65-32a71ffa0701",
@@ -557,7 +487,7 @@
     "fee": null,
     "source": "BEXCO",
     "original_url": "https://www.bexco.co.kr/kor/CMS/EventScheduleMgr/view.do?mCode=MN214&page=2&&event_seq=17011",
-    "created_at": "2026-12-23"
+    "created_at": "2026-12-24"
   },
   {
     "id": "3eb8f2fa-c5d4-528b-965b-9eda10b6ab8d",
@@ -571,7 +501,7 @@
     "fee": null,
     "source": "BEXCO",
     "original_url": "https://www.bexco.co.kr/kor/CMS/EventScheduleMgr/view.do?mCode=MN214&page=2&&event_seq=17012",
-    "created_at": "2026-12-23"
+    "created_at": "2026-12-24"
   },
   {
     "id": "b4089703-3080-5b98-a0cd-5554a966d4d5",
@@ -585,7 +515,7 @@
     "fee": null,
     "source": "BEXCO",
     "original_url": "https://www.bexco.co.kr/kor/CMS/EventScheduleMgr/view.do?mCode=MN214&page=2&&event_seq=16957",
-    "created_at": "2026-12-23"
+    "created_at": "2026-12-24"
   },
   {
     "id": "146bb229-bcd3-5d63-ae12-143512ed6f8b",
@@ -599,7 +529,7 @@
     "fee": null,
     "source": "SETEC",
     "original_url": "https://www.setec.or.kr/front/schedule/view.do?sIdx=2338",
-    "created_at": "2026-12-23"
+    "created_at": "2026-12-24"
   },
   {
     "id": "400cf975-7318-57bf-ae0b-21d5ecf5ae5d",
@@ -613,7 +543,7 @@
     "fee": null,
     "source": "BEXCO",
     "original_url": "https://www.bexco.co.kr/kor/CMS/EventScheduleMgr/view.do?mCode=MN214&page=2&&event_seq=16958",
-    "created_at": "2026-12-23"
+    "created_at": "2026-12-24"
   },
   {
     "id": "72299778-d9a6-539c-bd3c-f9c7818f20d2",
@@ -627,7 +557,7 @@
     "fee": null,
     "source": "SETEC",
     "original_url": "https://www.setec.or.kr/front/schedule/view.do?sIdx=2343",
-    "created_at": "2026-12-23"
+    "created_at": "2026-12-24"
   },
   {
     "id": "6949cf57-3b12-5485-8ad4-457102a4ace6",
@@ -641,7 +571,7 @@
     "fee": null,
     "source": "BEXCO",
     "original_url": "https://www.bexco.co.kr/kor/CMS/EventScheduleMgr/view.do?mCode=MN214&page=2&&event_seq=16959",
-    "created_at": "2026-12-23"
+    "created_at": "2026-12-24"
   },
   {
     "id": "286136c6-fa38-5751-95e8-c86dd4d45bd5",
@@ -655,7 +585,7 @@
     "fee": null,
     "source": "SETEC",
     "original_url": "https://www.setec.or.kr/front/schedule/view.do?sIdx=2342",
-    "created_at": "2026-12-23"
+    "created_at": "2026-12-24"
   },
   {
     "id": "02505b39-6264-5b0b-947d-60200474fba6",
@@ -669,7 +599,7 @@
     "fee": null,
     "source": "BEXCO",
     "original_url": "https://www.bexco.co.kr/kor/CMS/EventScheduleMgr/view.do?mCode=MN214&page=2&&event_seq=17019",
-    "created_at": "2026-12-23"
+    "created_at": "2026-12-24"
   },
   {
     "id": "2be33be3-eded-5695-b9e4-d11211da1453",
@@ -683,7 +613,7 @@
     "fee": null,
     "source": "BEXCO",
     "original_url": "https://www.bexco.co.kr/kor/CMS/EventScheduleMgr/view.do?mCode=MN214&page=2&&event_seq=17020",
-    "created_at": "2026-12-23"
+    "created_at": "2026-12-24"
   },
   {
     "id": "615953b0-9c14-576d-9fc2-1db6b7b99956",
@@ -697,6 +627,76 @@
     "fee": null,
     "source": "SETEC",
     "original_url": "https://www.setec.or.kr/front/schedule/view.do?sIdx=2346",
-    "created_at": "2026-12-23"
+    "created_at": "2026-12-24"
+  },
+  {
+    "id": "8f710551-3667-53c8-98a8-cc7195138172",
+    "title": "2027 헬스케어위크",
+    "image_url": "https://www.bexco.co.kr/resources/_Img/Contents/event_noimg01.jpg",
+    "description": "",
+    "venue": "BEXCO",
+    "location": "부산시 해운대구 APEC로",
+    "start_date": "2027-08-26",
+    "end_date": "2027-08-28",
+    "fee": null,
+    "source": "BEXCO",
+    "original_url": "https://www.bexco.co.kr/kor/CMS/EventScheduleMgr/view.do?mCode=MN214&page=2&&event_seq=16963",
+    "created_at": "2026-12-24"
+  },
+  {
+    "id": "dde67e78-d5fc-514b-a475-8686be2b61cb",
+    "title": "28 SS 서울패션위크",
+    "image_url": "https://www.setec.or.kr/file/viewImg.do?fIdx=3780",
+    "description": "",
+    "venue": "제1전시실",
+    "location": "서울시 강남구 도곡동",
+    "start_date": "2027-09-01",
+    "end_date": "2027-09-05",
+    "fee": null,
+    "source": "SETEC",
+    "original_url": "https://www.setec.or.kr/front/schedule/view.do?sIdx=2344",
+    "created_at": "2026-12-24"
+  },
+  {
+    "id": "aa2a9fdc-0634-5271-975d-389d90ff93cf",
+    "title": "2027 국제환경에너지산업전",
+    "image_url": "https://www.bexco.co.kr/resources/_Img/Contents/event_noimg01.jpg",
+    "description": "",
+    "venue": "BEXCO",
+    "location": "부산시 해운대구 APEC로",
+    "start_date": "2027-09-01",
+    "end_date": "2027-09-03",
+    "fee": null,
+    "source": "BEXCO",
+    "original_url": "https://www.bexco.co.kr/kor/CMS/EventScheduleMgr/view.do?mCode=MN214&page=3&&event_seq=16961",
+    "created_at": "2026-12-24"
+  },
+  {
+    "id": "8c3c3de2-9c4a-5c1e-b5b2-51b3f004dfaf",
+    "title": "2027 기후산업국제박람회",
+    "image_url": "https://www.bexco.co.kr/resources/_Img/Contents/event_noimg01.jpg",
+    "description": "",
+    "venue": "BEXCO",
+    "location": "부산시 해운대구 APEC로",
+    "start_date": "2027-09-01",
+    "end_date": "2027-09-03",
+    "fee": null,
+    "source": "BEXCO",
+    "original_url": "https://www.bexco.co.kr/kor/CMS/EventScheduleMgr/view.do?mCode=MN214&page=3&&event_seq=16962",
+    "created_at": "2026-12-24"
+  },
+  {
+    "id": "744ee0d9-b7fb-5507-b2d7-33b0949c7b02",
+    "title": "2027 월드 스마트시티 엑스포 & K-ICT Week in Busan 2027",
+    "image_url": "https://www.bexco.co.kr/resources/_Img/Contents/event_noimg01.jpg",
+    "description": "",
+    "venue": "BEXCO",
+    "location": "부산시 해운대구 APEC로",
+    "start_date": "2027-09-08",
+    "end_date": "2027-09-10",
+    "fee": null,
+    "source": "BEXCO",
+    "original_url": "https://www.bexco.co.kr/kor/CMS/EventScheduleMgr/view.do?mCode=MN214&page=3&&event_seq=16964",
+    "created_at": "2026-12-24"
   }
 ]
