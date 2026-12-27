@@ -1,75 +1,5 @@
 [
   {
-    "id": "f3a8db27-4e86-50cc-893b-922ba0a2f35e",
-    "title": "2026 강남아이즈 미디어 윈터페스타",
-    "image_url": "https://www.coex.co.kr/wp-content/uploads/2026/12/윈터페스타-배너-scaled.png",
-    "description": "",
-    "venue": "K-POP 광장",
-    "location": "서울시 강남구 삼성동",
-    "start_date": "2026-12-03",
-    "end_date": "2026-12-27",
-    "fee": null,
-    "source": "COEX",
-    "original_url": "https://www.coex.co.kr/exhibitions/2026-%ea%b0%95%eb%82%a8%ec%95%84%ec%9d%b4%ec%a6%88-%eb%af%b8%eb%94%94%ec%96%b4-%ec%9c%88%ed%84%b0%ed%8e%98%ec%8a%a4%ed%83%80/?var_page=1&search_start_date=2026.12.27&search_end_date=2027.01.27&list_type=LIST",
-    "created_at": "2026-12-27"
-  },
-  {
-    "id": "e5e1ca9a-4ecf-51a4-bd63-8c8bef7bd064",
-    "title": "2026서울아트쇼",
-    "image_url": "https://www.coex.co.kr/wp-content/uploads/2026/01/서울아트쇼_정사각형-SEOUL-ART-SHOW.jpg",
-    "description": "",
-    "venue": "Hall A",
-    "location": "서울시 강남구 삼성동",
-    "start_date": "2026-12-23",
-    "end_date": "2026-12-27",
-    "fee": null,
-    "source": "COEX",
-    "original_url": "https://www.coex.co.kr/exhibitions/2026%ec%84%9c%ec%9a%b8%ec%95%84%ed%8a%b8%ec%87%bc/?var_page=1&search_start_date=2026.12.27&search_end_date=2027.01.27&list_type=LIST",
-    "created_at": "2026-12-27"
-  },
-  {
-    "id": "429c032a-0423-572b-bf33-996033c9cee9",
-    "title": "업라이징 페스타 Vol.2",
-    "image_url": "https://www.coex.co.kr/wp-content/uploads/2026/05/코엑스-포스터.png",
-    "description": "",
-    "venue": "THE PLATZ",
-    "location": "서울시 강남구 삼성동",
-    "start_date": "2026-12-24",
-    "end_date": "2026-12-27",
-    "fee": null,
-    "source": "COEX",
-    "original_url": "https://www.coex.co.kr/exhibitions/%ec%97%85%eb%9d%bc%ec%9d%b4%ec%a7%95-%ed%8e%98%ec%8a%a4%ed%83%80-vol-2/?var_page=1&search_start_date=2026.12.27&search_end_date=2027.01.27&list_type=LIST",
-    "created_at": "2026-12-27"
-  },
-  {
-    "id": "fd550dea-9b78-544e-bfb3-ee1b8f2f8841",
-    "title": "서울일러스트레이션페어V.22",
-    "image_url": "https://www.coex.co.kr/wp-content/uploads/2025/03/SIFV.22_웹배너-오씨메이커스.png",
-    "description": "",
-    "venue": "Hall C",
-    "location": "서울시 강남구 삼성동",
-    "start_date": "2026-12-24",
-    "end_date": "2026-12-27",
-    "fee": null,
-    "source": "COEX",
-    "original_url": "https://www.coex.co.kr/exhibitions/%ec%84%9c%ec%9a%b8%ec%9d%bc%eb%9f%ac%ec%8a%a4%ed%8a%b8%eb%a0%88%ec%9d%b4%ec%85%98%ed%8e%98%ec%96%b4v-22/?var_page=1&search_start_date=2026.12.27&search_end_date=2027.01.27&list_type=LIST",
-    "created_at": "2026-12-27"
-  },
-  {
-    "id": "fb5941cd-814b-5a1f-aabe-f12fa362c678",
-    "title": "제440회 웨덱스 웨딩박람회",
-    "image_url": "https://www.coex.co.kr/wp-content/uploads/2026/12/2026-웨딩박람회_엠블럼_1.jpg",
-    "description": "",
-    "venue": "코엑스 3층 컨퍼런스룸 317호~318호",
-    "location": "서울시 강남구 삼성동",
-    "start_date": "2026-12-26",
-    "end_date": "2026-12-27",
-    "fee": null,
-    "source": "COEX",
-    "original_url": "https://www.coex.co.kr/exhibitions/%ec%a0%9c440%ed%9a%8c-%ec%9b%a8%eb%8d%b1%ec%8a%a4-%ec%9b%a8%eb%94%a9%eb%b0%95%eb%9e%8c%ed%9a%8c/?var_page=1&search_start_date=2026.12.27&search_end_date=2027.01.27&list_type=LIST",
-    "created_at": "2026-12-27"
-  },
-  {
     "id": "15ff0c79-2a45-5e47-8c0d-a6bc358bb3bc",
     "title": "제2회 서울 가구·인테리어 박람회",
     "image_url": "https://www.setec.or.kr/file/viewImg.do?fIdx=3753",
@@ -81,34 +11,6 @@
     "fee": null,
     "source": "SETEC",
     "original_url": "https://www.setec.or.kr/front/schedule/view.do?sIdx=2297",
-    "created_at": "2026-12-27"
-  },
-  {
-    "id": "757c75ab-259d-53e5-9986-107bf1040c89",
-    "title": "아이티웨딩&혼수박람회",
-    "image_url": "https://cdn.coexmagok.co.kr/wp-content/uploads/2025/05/09093307/%EC%95%84%EC%9D%B4%ED%8B%B0%EC%9B%A8%EB%94%A9%EB%B0%B0%EB%84%88_610X610-2.jpg",
-    "description": "",
-    "venue": "COEX Magok",
-    "location": "서울시 강서구 마곡동",
-    "start_date": "2026-12-26",
-    "end_date": "2026-12-27",
-    "fee": null,
-    "source": "COEX Magok",
-    "original_url": "https://coexmagok.co.kr/exhibitions/%ec%95%84%ec%9d%b4%ed%8b%b0%ec%9b%a8%eb%94%a9%ed%98%bc%ec%88%98%eb%b0%95%eb%9e%8c%ed%9a%8c-7/",
-    "created_at": "2026-12-27"
-  },
-  {
-    "id": "52d02da1-b751-5b0a-8a2e-54a7b7536830",
-    "title": "2026 코리아 뮤직 위드 클래식 [더 케이마스터] - 2026-27 백지영 전국투어 콘서트",
-    "image_url": "https://www.coex.co.kr/wp-content/uploads/2026/11/백지영백일몽_포스터최종-scaled.jpg",
-    "description": "",
-    "venue": "Hall D",
-    "location": "서울시 강남구 삼성동",
-    "start_date": "2026-12-27",
-    "end_date": "2026-12-27",
-    "fee": null,
-    "source": "COEX",
-    "original_url": "https://www.coex.co.kr/exhibitions/2026-%ec%bd%94%eb%a6%ac%ec%95%84-%eb%ae%a4%ec%a7%81-%ec%9c%84%eb%93%9c-%ed%81%b4%eb%9e%98%ec%8b%9d-%eb%8d%94-%ec%bc%80%ec%9d%b4%eb%a7%88%ec%8a%a4%ed%84%b0-2026-27-%eb%b0%b1%ec%a7%80%ec%98%81/?var_page=1&search_start_date=2026.12.27&search_end_date=2027.01.27&list_type=LIST",
     "created_at": "2026-12-27"
   },
   {
@@ -140,7 +42,7 @@
     "created_at": "2026-12-27"
   },
   {
-    "id": "ff6b717e-9c6e-586d-a6fb-842771a1251a",
+    "id": "f2a7a067-dc59-5c7c-9866-0d7446dc9077",
     "title": "2026 코리아 뮤직 위드 클래식 [더 케이마스터] - 2026-27 엠씨더맥스 이수 콘서트",
     "image_url": "https://www.coex.co.kr/wp-content/uploads/2026/11/이수포스터.gif",
     "description": "",
@@ -150,11 +52,11 @@
     "end_date": "2027-01-01",
     "fee": null,
     "source": "COEX",
-    "original_url": "https://www.coex.co.kr/exhibitions/2026-%ec%bd%94%eb%a6%ac%ec%95%84-%eb%ae%a4%ec%a7%81-%ec%9c%84%eb%93%9c-%ed%81%b4%eb%9e%98%ec%8b%9d-%eb%8d%94-%ec%bc%80%ec%9d%b4%eb%a7%88%ec%8a%a4%ed%84%b0-2026-27-%ec%97%a0%ec%94%a8%eb%8d%94/?var_page=1&search_start_date=2026.12.27&search_end_date=2027.01.27&list_type=LIST",
+    "original_url": "https://www.coex.co.kr/exhibitions/2026-%ec%bd%94%eb%a6%ac%ec%95%84-%eb%ae%a4%ec%a7%81-%ec%9c%84%eb%93%9c-%ed%81%b4%eb%9e%98%ec%8b%9d-%eb%8d%94-%ec%bc%80%ec%9d%b4%eb%a7%88%ec%8a%a4%ed%84%b0-2026-27-%ec%97%a0%ec%94%a8%eb%8d%94/?var_page=1&search_start_date=2026.12.28&search_end_date=2027.01.28&list_type=LIST",
     "created_at": "2026-12-27"
   },
   {
-    "id": "d16e5e57-9557-5961-b6bd-a7b8a2899d9c",
+    "id": "5eaf75ba-8cd8-5a66-949e-ff4d3abdd663",
     "title": "2027학년도 정시 전문대학 입학정보박람회",
     "image_url": "https://www.coex.co.kr/wp-content/uploads/2026/12/코엑스홈페이지640x640.png",
     "description": "",
@@ -164,7 +66,7 @@
     "end_date": "2027-01-08",
     "fee": null,
     "source": "COEX",
-    "original_url": "https://www.coex.co.kr/exhibitions/2027%ed%95%99%eb%85%84%eb%8f%84-%ec%a0%95%ec%8b%9c-%ec%a0%84%eb%ac%b8%eb%8c%80%ed%95%99-%ec%9e%85%ed%95%99%ec%a0%95%eb%b3%b4%eb%b0%95%eb%9e%8c%ed%9a%8c/?var_page=1&search_start_date=2026.12.27&search_end_date=2027.01.27&list_type=LIST",
+    "original_url": "https://www.coex.co.kr/exhibitions/2027%ed%95%99%eb%85%84%eb%8f%84-%ec%a0%95%ec%8b%9c-%ec%a0%84%eb%ac%b8%eb%8c%80%ed%95%99-%ec%9e%85%ed%95%99%ec%a0%95%eb%b3%b4%eb%b0%95%eb%9e%8c%ed%9a%8c/?var_page=1&search_start_date=2026.12.28&search_end_date=2027.01.28&list_type=LIST",
     "created_at": "2026-12-27"
   },
   {
@@ -182,7 +84,7 @@
     "created_at": "2026-12-27"
   },
   {
-    "id": "778f99ff-9435-5c84-9a48-aea9fe12c1e5",
+    "id": "f0bfcc72-0615-55be-ac6a-1a19dad0e741",
     "title": "edm세계유학박람회",
     "image_url": "https://www.coex.co.kr/wp-content/uploads/2026/12/코엑스-캘린더-이미지_600x600.png",
     "description": "",
@@ -192,11 +94,11 @@
     "end_date": "2027-01-10",
     "fee": null,
     "source": "COEX",
-    "original_url": "https://www.coex.co.kr/exhibitions/edm%ec%84%b8%ea%b3%84%ec%9c%a0%ed%95%99%eb%b0%95%eb%9e%8c%ed%9a%8c-5/?var_page=1&search_start_date=2026.12.27&search_end_date=2027.01.27&list_type=LIST",
+    "original_url": "https://www.coex.co.kr/exhibitions/edm%ec%84%b8%ea%b3%84%ec%9c%a0%ed%95%99%eb%b0%95%eb%9e%8c%ed%9a%8c-5/?var_page=1&search_start_date=2026.12.28&search_end_date=2027.01.28&list_type=LIST",
     "created_at": "2026-12-27"
   },
   {
-    "id": "3f1a82c0-b07a-5997-b629-d6820ab7d0ca",
+    "id": "b94b8903-3ae3-5caf-8c54-b0a261633fc4",
     "title": "제 67회 춘계 웨덱스코리아 웨딩박람회",
     "image_url": "https://www.coex.co.kr/wp-content/uploads/2026/12/67회_웨덱스코리아엠블럼-웨덱스웨딩.jpg",
     "description": "",
@@ -206,7 +108,7 @@
     "end_date": "2027-01-10",
     "fee": null,
     "source": "COEX",
-    "original_url": "https://www.coex.co.kr/exhibitions/%ec%a0%9c-67%ed%9a%8c-%ec%b6%98%ec%b6%94%ea%b3%84-%ec%9b%a8%eb%8d%b1%ec%8a%a4%ec%bd%94%eb%a6%ac%ec%95%84-%ec%9b%a8%eb%94%a9%eb%b0%95%eb%9e%8c%ed%9a%8c/?var_page=1&search_start_date=2026.12.27&search_end_date=2027.01.27&list_type=LIST",
+    "original_url": "https://www.coex.co.kr/exhibitions/%ec%a0%9c-67%ed%9a%8c-%ec%b6%98%ec%b6%94%ea%b3%84-%ec%9b%a8%eb%8d%b1%ec%8a%a4%ec%bd%94%eb%a6%ac%ec%95%84-%ec%9b%a8%eb%94%a9%eb%b0%95%eb%9e%8c%ed%9a%8c/?var_page=1&search_start_date=2026.12.28&search_end_date=2027.01.28&list_type=LIST",
     "created_at": "2026-12-27"
   },
   {
@@ -224,7 +126,7 @@
     "created_at": "2026-12-27"
   },
   {
-    "id": "df933f25-4945-52f0-8984-16ea2657fa15",
+    "id": "a1d7d323-30cf-530e-8335-65de709935c7",
     "title": "2027 맘스홀릭베이비 페어",
     "image_url": "https://www.coex.co.kr/wp-content/uploads/2026/11/맘스홀릭베이비페어-키비주얼-sukwoo-lee.jpg",
     "description": "",
@@ -234,7 +136,7 @@
     "end_date": "2027-01-17",
     "fee": null,
     "source": "COEX",
-    "original_url": "https://www.coex.co.kr/exhibitions/2027-%eb%a7%98%ec%8a%a4%ed%99%80%eb%a6%ad%eb%b2%a0%ec%9d%b4%eb%b9%84-%ed%8e%98%ec%96%b4/?var_page=1&search_start_date=2026.12.27&search_end_date=2027.01.27&list_type=LIST",
+    "original_url": "https://www.coex.co.kr/exhibitions/2027-%eb%a7%98%ec%8a%a4%ed%99%80%eb%a6%ad%eb%b2%a0%ec%9d%b4%eb%b9%84-%ed%8e%98%ec%96%b4/?var_page=1&search_start_date=2026.12.28&search_end_date=2027.01.28&list_type=LIST",
     "created_at": "2026-12-27"
   },
   {
@@ -252,7 +154,7 @@
     "created_at": "2026-12-27"
   },
   {
-    "id": "8572dc6e-e29e-578c-9c93-b9aaee24444c",
+    "id": "6e3c2cf0-b443-5883-8f4d-4213c31b77fb",
     "title": "2027 유학박람회",
     "image_url": "https://www.coex.co.kr/wp-content/uploads/2026/12/게재-일정-이미지-610-610.png",
     "description": "",
@@ -262,7 +164,91 @@
     "end_date": "2027-01-16",
     "fee": null,
     "source": "COEX",
-    "original_url": "https://www.coex.co.kr/exhibitions/2027-%ec%9c%a0%ed%95%99%eb%b0%95%eb%9e%8c%ed%9a%8c/?var_page=1&search_start_date=2026.12.27&search_end_date=2027.01.27&list_type=LIST",
+    "original_url": "https://www.coex.co.kr/exhibitions/2027-%ec%9c%a0%ed%95%99%eb%b0%95%eb%9e%8c%ed%9a%8c/?var_page=1&search_start_date=2026.12.28&search_end_date=2027.01.28&list_type=LIST",
+    "created_at": "2026-12-27"
+  },
+  {
+    "id": "d9426258-9d0f-5485-bf22-77d65b27c9bc",
+    "title": "2027 호텔페어",
+    "image_url": "https://www.coex.co.kr/wp-content/uploads/2026/11/2027호텔페어_610x610-이름.jpg",
+    "description": "",
+    "venue": "Hall D",
+    "location": "서울시 강남구 삼성동",
+    "start_date": "2027-01-20",
+    "end_date": "2027-01-22",
+    "fee": null,
+    "source": "COEX",
+    "original_url": "https://www.coex.co.kr/exhibitions/2027-%ed%98%b8%ed%85%94%ed%8e%98%ec%96%b4/?var_page=1&search_start_date=2026.12.28&search_end_date=2027.01.28&list_type=LIST",
+    "created_at": "2026-12-27"
+  },
+  {
+    "id": "9fdaabd3-e081-5600-93a6-38c28c27dd1a",
+    "title": "월드 아트페스타",
+    "image_url": "https://www.coex.co.kr/wp-content/uploads/2026/11/ARTFESTA2027_Poster_1080x1080.jpg",
+    "description": "",
+    "venue": "Hall C",
+    "location": "서울시 강남구 삼성동",
+    "start_date": "2027-01-21",
+    "end_date": "2027-01-24",
+    "fee": null,
+    "source": "COEX",
+    "original_url": "https://www.coex.co.kr/exhibitions/%ec%9b%94%eb%93%9c-%ec%95%84%ed%8a%b8%ed%8e%98%ec%8a%a4%ed%83%80/?var_page=1&search_start_date=2026.12.28&search_end_date=2027.01.28&list_type=LIST",
+    "created_at": "2026-12-27"
+  },
+  {
+    "id": "16290a33-f646-5e75-9f57-87d85ba57f91",
+    "title": "2027 하우징브랜드페어/서울 툴&세이프티쇼",
+    "image_url": "https://www.coex.co.kr/wp-content/uploads/2026/11/2027하우징브랜드페어_툴앤세이프티쇼_동아전람_이미지-신성섭.jpg",
+    "description": "",
+    "venue": "Hall A",
+    "location": "서울시 강남구 삼성동",
+    "start_date": "2027-01-21",
+    "end_date": "2027-01-24",
+    "fee": null,
+    "source": "COEX",
+    "original_url": "https://www.coex.co.kr/exhibitions/2027-%ed%95%98%ec%9a%b0%ec%a7%95%eb%b8%8c%eb%9e%9c%eb%93%9c%ed%8e%98%ec%96%b4-%ec%84%9c%ec%9a%b8-%ed%88%b4%ec%84%b8%ec%9d%b4%ed%94%84%ed%8b%b0%ec%87%bc/?var_page=1&search_start_date=2026.12.28&search_end_date=2027.01.28&list_type=LIST",
+    "created_at": "2026-12-27"
+  },
+  {
+    "id": "eb8ae440-7c7c-544a-bb46-207e0cdc0839",
+    "title": "2027 대한민국 조경*정원 박람회",
+    "image_url": "https://www.coex.co.kr/wp-content/uploads/2026/11/2027대한민국조경정원박람회_동아전람_이미지-신성섭.jpg",
+    "description": "",
+    "venue": "Hall B1",
+    "location": "서울시 강남구 삼성동",
+    "start_date": "2027-01-21",
+    "end_date": "2027-01-24",
+    "fee": null,
+    "source": "COEX",
+    "original_url": "https://www.coex.co.kr/exhibitions/2027-%eb%8c%80%ed%95%9c%eb%af%bc%ea%b5%ad-%ec%a1%b0%ea%b2%bd%ec%a0%95%ec%9b%90-%eb%b0%95%eb%9e%8c%ed%9a%8c/?var_page=1&search_start_date=2026.12.28&search_end_date=2027.01.28&list_type=LIST",
+    "created_at": "2026-12-27"
+  },
+  {
+    "id": "1487030b-be06-5fb4-adc5-fa75d2ca8917",
+    "title": "제11회 서울 건강산업 박람회",
+    "image_url": "https://www.coex.co.kr/wp-content/uploads/2026/11/제11회서울건강산업박람회_동아전람_이미지-신성섭.jpg",
+    "description": "",
+    "venue": "Hall B2",
+    "location": "서울시 강남구 삼성동",
+    "start_date": "2027-01-21",
+    "end_date": "2027-01-24",
+    "fee": null,
+    "source": "COEX",
+    "original_url": "https://www.coex.co.kr/exhibitions/%ec%a0%9c11%ed%9a%8c-%ec%84%9c%ec%9a%b8-%ea%b1%b4%ea%b0%95%ec%82%b0%ec%97%85-%eb%b0%95%eb%9e%8c%ed%9a%8c/?var_page=1&search_start_date=2026.12.28&search_end_date=2027.01.28&list_type=LIST",
+    "created_at": "2026-12-27"
+  },
+  {
+    "id": "014bae48-aa6a-5a6f-86d7-3f6dc59e6214",
+    "title": "유학네트 유학박람회",
+    "image_url": "https://www.coex.co.kr/wp-content/uploads/2026/12/코엑스-행사-일정-포스터.png",
+    "description": "",
+    "venue": "컨퍼런스룸(남) 3F",
+    "location": "서울시 강남구 삼성동",
+    "start_date": "2027-01-22",
+    "end_date": "2027-01-23",
+    "fee": null,
+    "source": "COEX",
+    "original_url": "https://www.coex.co.kr/exhibitions/%ec%9c%a0%ed%95%99%eb%84%a4%ed%8a%b8-%ec%9c%a0%ed%95%99%eb%b0%95%eb%9e%8c%ed%9a%8c-9/?var_page=1&search_start_date=2026.12.28&search_end_date=2027.01.28&list_type=LIST",
     "created_at": "2026-12-27"
   },
   {
@@ -672,7 +658,7 @@
     "created_at": "2026-12-27"
   },
   {
-    "id": "744ee0d9-b7fb-5507-b2d7-33b0949c7b02",
+    "id": "6ec9dea2-ecf6-59a7-a599-8db9d34cf706",
     "title": "2027 월드 스마트시티 엑스포 & K-ICT Week in Busan 2027",
     "image_url": "https://www.bexco.co.kr/resources/_Img/Contents/event_noimg01.jpg",
     "description": "",
@@ -682,7 +668,7 @@
     "end_date": "2027-09-10",
     "fee": null,
     "source": "BEXCO",
-    "original_url": "https://www.bexco.co.kr/kor/CMS/EventScheduleMgr/view.do?mCode=MN214&page=3&&event_seq=16964",
+    "original_url": "https://www.bexco.co.kr/kor/CMS/EventScheduleMgr/view.do?mCode=MN214&page=2&&event_seq=16964",
     "created_at": "2026-12-27"
   },
   {
@@ -697,6 +683,20 @@
     "fee": null,
     "source": "SETEC",
     "original_url": "https://www.setec.or.kr/front/schedule/view.do?sIdx=2334",
+    "created_at": "2026-12-27"
+  },
+  {
+    "id": "c1b2959f-4777-50ea-9cdf-182efff4c9c9",
+    "title": "FLY ASIA 2027",
+    "image_url": "https://www.bexco.co.kr/resources/_Img/Contents/event_noimg01.jpg",
+    "description": "",
+    "venue": "BEXCO",
+    "location": "부산시 해운대구 APEC로",
+    "start_date": "2027-09-21",
+    "end_date": "2027-09-23",
+    "fee": null,
+    "source": "BEXCO",
+    "original_url": "https://www.bexco.co.kr/kor/CMS/EventScheduleMgr/view.do?mCode=MN214&page=3&&event_seq=17024",
     "created_at": "2026-12-27"
   }
 ]
